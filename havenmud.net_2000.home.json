@@ -1,0 +1,2846 @@
+{
+  "version": 1,
+  "rooms": [
+    {
+      "id": 700,
+      "name": "Chester's City Square",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 706,
+        "north": 701,
+        "south": 712,
+        "west": 739
+      },
+      "position": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 701,
+      "name": "Entrance to the Abbey of Saint John",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 702,
+        "south": 700,
+        "up": 3700
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 702,
+      "name": "Hallway in the Abbey of Saint John",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 703,
+        "north": 704,
+        "west": 701
+      },
+      "position": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 703,
+      "name": "By the Altar in the Abbey of Saint John",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 702
+      },
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 704,
+      "name": "Hallway in the Abbey of Saint John",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 705,
+        "south": 702
+      },
+      "position": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 705,
+      "name": "The Donation Room in the Abbey of Saint John",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 704
+      },
+      "position": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 706,
+      "name": "Top of Merchants' Row",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 707,
+        "south": 708,
+        "west": 700
+      },
+      "position": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 707,
+      "name": "The Hidden Dragon Pub",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 754,
+        "west": 706
+      },
+      "position": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 708,
+      "name": "Junction of Merchants' Row and Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 709,
+        "north": 706,
+        "south": 717,
+        "west": 712
+      },
+      "position": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 709,
+      "name": "Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 710,
+        "south": 30823,
+        "west": 708
+      },
+      "position": {
+        "x": 2,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 710,
+      "name": "Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 711,
+        "west": 709
+      },
+      "position": {
+        "x": 3,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 711,
+      "name": "Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 757,
+        "west": 710
+      },
+      "position": {
+        "x": 4,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 712,
+      "name": "Centre of Main Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 708,
+        "north": 700,
+        "south": 755,
+        "west": 713
+      },
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 713,
+      "name": "Junction of Wanderer's Way and Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 712,
+        "north": 739,
+        "south": 738,
+        "west": 714
+      },
+      "position": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 714,
+      "name": "Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 713,
+        "west": 715
+      },
+      "position": {
+        "x": -2,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 715,
+      "name": "Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 714,
+        "west": 716
+      },
+      "position": {
+        "x": -3,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 716,
+      "name": "Main Street",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 715,
+        "west": 758
+      },
+      "position": {
+        "x": -4,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 717,
+      "name": "Merchants' Row",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 708,
+        "south": 718
+      },
+      "position": {
+        "x": 1,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 718,
+      "name": "Merchants' Row",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 719,
+        "north": 717,
+        "south": 720
+      },
+      "position": {
+        "x": 1,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 719,
+      "name": "Maluda's Armour",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 718
+      },
+      "position": {
+        "x": 2,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 720,
+      "name": "Merchants' Row",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 722,
+        "north": 718,
+        "south": 723,
+        "west": 721
+      },
+      "position": {
+        "x": 1,
+        "y": -5,
+        "z": 0
+      },
+      "doors": {
+        "west": [
+          "open west"
+        ]
+      }
+    },
+    {
+      "id": 721,
+      "name": "Loric's Fine Weaponry",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 720
+      },
+      "position": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 722,
+      "name": "Herb's Workshop",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 720
+      },
+      "position": {
+        "x": 2,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 723,
+      "name": "Merchants' Row",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 724,
+        "north": 720,
+        "south": 725
+      },
+      "position": {
+        "x": 1,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 724,
+      "name": "Jeffer's Baked Goods",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 723
+      },
+      "position": {
+        "x": 2,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 725,
+      "name": "Junction of Merchants' Row and Inner Gate Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 726,
+        "north": 723,
+        "west": 727
+      },
+      "position": {
+        "x": 1,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 726,
+      "name": "Martin's Map Shop",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 725
+      },
+      "position": {
+        "x": 2,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 727,
+      "name": "Inner Gate Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 725,
+        "south": 761,
+        "west": 728
+      },
+      "position": {
+        "x": 0,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 728,
+      "name": "Junction of Wanderer's Way and Inner Gate Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 727,
+        "north": 730,
+        "west": 729
+      },
+      "position": {
+        "x": -1,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 729,
+      "name": "The Barking Parrot",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 728
+      },
+      "position": {
+        "x": -2,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 730,
+      "name": "Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 731,
+        "north": 733,
+        "south": 728,
+        "west": 732
+      },
+      "position": {
+        "x": -1,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 731,
+      "name": "Alice's Fine Gems",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 730
+      },
+      "position": {
+        "x": 0,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 732,
+      "name": "The Golden Griffin General Store",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 730
+      },
+      "position": {
+        "x": -2,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 733,
+      "name": "Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 735,
+        "south": 730,
+        "west": 734
+      },
+      "position": {
+        "x": -1,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 734,
+      "name": "Old May's Mystic Shop",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 733
+      },
+      "position": {
+        "x": -2,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 735,
+      "name": "Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 736,
+        "north": 738,
+        "south": 733,
+        "west": 737
+      },
+      "position": {
+        "x": -1,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 736,
+      "name": "Sean's Elixers and Potions",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 735
+      },
+      "position": {
+        "x": 0,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 737,
+      "name": "Gerome's Currency Exchange",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 735
+      },
+      "position": {
+        "x": -2,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 738,
+      "name": "Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 713,
+        "south": 735
+      },
+      "position": {
+        "x": -1,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 739,
+      "name": "Northern Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 700,
+        "north": 740,
+        "south": 713,
+        "west": 896
+      },
+      "position": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 754,
+      "name": "At the Bar in the Hidden Dragon Pub",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "west": 707
+      },
+      "position": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 755,
+      "name": "Alley",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 712,
+        "south": 756
+      },
+      "position": {
+        "x": 0,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 757,
+      "name": "The East Gate of Chester",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 3503,
+        "west": 711
+      },
+      "position": {
+        "x": 5,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 758,
+      "name": "The West Gate of Chester",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 716,
+        "west": 6000
+      },
+      "position": {
+        "x": -5,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 896,
+      "name": "Chester Jail",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 739
+      },
+      "position": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 3502,
+      "name": "The Great Highway",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3525,
+        "west": 3503
+      },
+      "position": {
+        "x": 7,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3503,
+      "name": "On the Outskirts of Chester",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3502,
+        "north": 11100,
+        "west": 757
+      },
+      "position": {
+        "x": 6,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3525,
+      "name": "The Great Highway",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3526,
+        "west": 3502
+      },
+      "position": {
+        "x": 8,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3526,
+      "name": "The Great Highway",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3527,
+        "north": 8950,
+        "west": 3525
+      },
+      "position": {
+        "x": 9,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3527,
+      "name": "The Eastern Road",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3528,
+        "west": 3526
+      },
+      "position": {
+        "x": 10,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3528,
+      "name": "The Eastern Road",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3529,
+        "west": 3527
+      },
+      "position": {
+        "x": 11,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3529,
+      "name": "The Eastern Road Before a Forest",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3530,
+        "north": 29900,
+        "west": 3528
+      },
+      "position": {
+        "x": 12,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3530,
+      "name": "Entering the Dark Forest",
+      "area": "Miden'nar",
+      "environment": "desert",
+      "exits": {
+        "east": 3531,
+        "south": 6801,
+        "west": 3529
+      },
+      "position": {
+        "x": 13,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3531,
+      "name": "Into a Dark Forest",
+      "area": "Miden'nar",
+      "environment": "desert",
+      "exits": {
+        "east": 3532,
+        "west": 3530
+      },
+      "position": {
+        "x": 14,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3532,
+      "name": "Deep in a Dark Forest",
+      "area": "Miden'nar",
+      "environment": "desert",
+      "exits": {
+        "east": 3569,
+        "south": 3585,
+        "west": 3531
+      },
+      "position": {
+        "x": 15,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3585,
+      "name": "A Small Game Trail",
+      "area": "Miden'nar",
+      "environment": "indoors",
+      "exits": {
+        "east": 3587,
+        "north": 3532,
+        "south": 3586
+      },
+      "position": {
+        "x": 15,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 3586,
+      "name": "A Small Clearing",
+      "area": "Miden'nar",
+      "environment": "indoors",
+      "exits": {
+        "north": 3585,
+        "south": 20000
+      },
+      "position": {
+        "x": 15,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 4500,
+      "name": "Rusty Gateway to Sacred Heart Sanitarium",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "forest",
+      "exits": {
+        "north": 4501,
+        "south": 6004
+      },
+      "position": {
+        "x": -9,
+        "y": -1,
+        "z": 0
+      },
+      "doors": {
+        "north": [
+          "open north",
+          "open gate"
+        ]
+      }
+    },
+    {
+      "id": 4501,
+      "name": "The Garden of Gargoyles",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "forest",
+      "exits": {
+        "south": 4500,
+        "up": 4502
+      },
+      "position": {
+        "x": -9,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 4502,
+      "name": "Entryway to the Asylum",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "down": 4501,
+        "north": 4503
+      },
+      "position": {
+        "x": -9,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
+      "id": 4503,
+      "name": "Echoing Screams of Despair",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "east": 4551,
+        "north": 4504,
+        "south": 4502
+      },
+      "position": {
+        "x": -9,
+        "y": 1,
+        "z": 1
+      },
+      "doors": {
+        "east": [
+          "un e",
+          "un e"
+        ],
+        "north": [
+          "un",
+          "un n",
+          "un we"
+        ]
+      }
+    },
+    {
+      "id": 4504,
+      "name": "Registration Desk",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "north": 4505,
+        "south": 4503
+      },
+      "position": {
+        "x": -9,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 4505,
+      "name": "Restricted Area",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "east": 4507,
+        "south": 4504,
+        "west": 4506
+      },
+      "position": {
+        "x": -9,
+        "y": 3,
+        "z": 1
+      }
+    },
+    {
+      "id": 4506,
+      "name": "Nurse's Lounge",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "east": 4505
+      },
+      "position": {
+        "x": -10,
+        "y": 3,
+        "z": 1
+      }
+    },
+    {
+      "id": 4507,
+      "name": "The Main Office of Dr. Nero",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "west": 4505
+      },
+      "position": {
+        "x": -8,
+        "y": 3,
+        "z": 1
+      }
+    },
+    {
+      "id": 4509,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "east": 4508,
+        "north": 4512,
+        "up": 4505,
+        "west": 4510
+      },
+      "position": {
+        "x": -9,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 4512,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "east": 4513,
+        "north": 4515,
+        "south": 4509,
+        "west": 4511
+      },
+      "position": {
+        "x": -9,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 4514,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "north": 4519,
+        "south": 4513,
+        "west": 4515
+      },
+      "position": {
+        "x": -8,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 4515,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "east": 4514,
+        "north": 4518,
+        "south": 4512,
+        "west": 4516
+      },
+      "position": {
+        "x": -9,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 4516,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "east": 4515,
+        "north": 4517,
+        "south": 4511
+      },
+      "position": {
+        "x": -10,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 4517,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "east": 4518,
+        "south": 4516
+      },
+      "position": {
+        "x": -10,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 4518,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "east": 4519,
+        "south": 4515,
+        "west": 4517
+      },
+      "position": {
+        "x": -9,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 4519,
+      "name": "The Courtyard of Serenity",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "field",
+      "exits": {
+        "south": 4514,
+        "west": 4518
+      },
+      "position": {
+        "x": -8,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 4550,
+      "name": "Patient Room 1-A",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "south": 4551
+      },
+      "position": {
+        "x": -8,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 4551,
+      "name": "Women and Children's Ward Hallway",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "east": 4554,
+        "north": 4550,
+        "south": 4552,
+        "west": 4503
+      },
+      "position": {
+        "x": -8,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 4552,
+      "name": "Patient Room 1-B",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "north": 4551
+      },
+      "position": {
+        "x": -8,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
+      "id": 4553,
+      "name": "Patient Room 1-C",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "south": 4554
+      },
+      "position": {
+        "x": -7,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 4554,
+      "name": "Women and Children's Ward Hallway",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "east": 4557,
+        "north": 4553,
+        "south": 4555,
+        "west": 4551
+      },
+      "position": {
+        "x": -7,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 4555,
+      "name": "Patient Room 1-D",
+      "area": "Sacred Heart Sanitarium",
+      "environment": "indoors",
+      "exits": {
+        "north": 4554
+      },
+      "position": {
+        "x": -7,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
+      "id": 6000,
+      "name": "The edge of the forest",
+      "area": "Haon Dor Forest",
+      "environment": "field",
+      "exits": {
+        "east": 758,
+        "west": 6001
+      },
+      "position": {
+        "x": -6,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6001,
+      "name": "A trail through the light forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6000,
+        "west": 6002
+      },
+      "position": {
+        "x": -7,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6002,
+      "name": "A trail through the light forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6001,
+        "south": 6011,
+        "west": 6004
+      },
+      "position": {
+        "x": -8,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6004,
+      "name": "A trail through the dense forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6002,
+        "north": 4500,
+        "west": 6100
+      },
+      "position": {
+        "x": -9,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6100,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6004,
+        "south": 6005,
+        "west": 6101
+      },
+      "position": {
+        "x": -10,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6101,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6100,
+        "north": 15600,
+        "south": 6104,
+        "west": 6102
+      },
+      "position": {
+        "x": -11,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 7064,
+      "name": "Foyer to the Toreador Mansion",
+      "area": "New Clan Halls",
+      "environment": "indoors",
+      "exits": {
+        "down": 11124,
+        "north": 7067
+      },
+      "position": {
+        "x": 9,
+        "y": 3,
+        "z": 1
+      }
+    },
+    {
+      "id": 7065,
+      "name": "The Forge of the Toreador",
+      "area": "New Clan Halls",
+      "environment": "indoors",
+      "exits": {
+        "east": 7066
+      },
+      "position": {
+        "x": 7,
+        "y": 4,
+        "z": 1
+      }
+    },
+    {
+      "id": 7066,
+      "name": "The Armory",
+      "area": "New Clan Halls",
+      "environment": "indoors",
+      "exits": {
+        "east": 7067,
+        "west": 7065
+      },
+      "position": {
+        "x": 8,
+        "y": 4,
+        "z": 1
+      },
+      "doors": {
+        "west": [
+          "open west"
+        ]
+      }
+    },
+    {
+      "id": 7067,
+      "name": "The Toreador Library",
+      "area": "New Clan Halls",
+      "environment": "indoors",
+      "exits": {
+        "south": 7064,
+        "west": 7066
+      },
+      "position": {
+        "x": 9,
+        "y": 4,
+        "z": 1
+      }
+    },
+    {
+      "id": 8901,
+      "name": "The Holy Grove",
+      "area": "Holy Grove",
+      "environment": "forest",
+      "exits": {
+        "east": 8902,
+        "south": 8904
+      },
+      "position": {
+        "x": 10,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 8902,
+      "name": "The Grove Converges",
+      "area": "Holy Grove",
+      "environment": "forest",
+      "exits": {
+        "east": 8903,
+        "north": 8909,
+        "south": 8905,
+        "west": 8901
+      },
+      "position": {
+        "x": 11,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 8904,
+      "name": "The Center of the Grove",
+      "area": "Holy Grove",
+      "environment": "forest",
+      "exits": {
+        "east": 8905,
+        "north": 8901,
+        "south": 8907,
+        "west": 8951
+      },
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 8909,
+      "name": "The Weeping Stones",
+      "area": "Holy Grove",
+      "environment": "field",
+      "exits": {
+        "north": 8910,
+        "south": 8902
+      },
+      "position": {
+        "x": 11,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 8910,
+      "name": "South Stream of the Weeping Stones",
+      "area": "Holy Grove",
+      "environment": "indoors",
+      "exits": {
+        "north": 8911,
+        "south": 8909
+      },
+      "position": {
+        "x": 11,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 8911,
+      "name": "Path Near Stream of the Weeping Stones",
+      "area": "Holy Grove",
+      "environment": "indoors",
+      "exits": {
+        "north": 8912,
+        "south": 8910,
+        "west": 8921
+      },
+      "position": {
+        "x": 11,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 8912,
+      "name": "Near the Maple Tree",
+      "area": "Holy Grove",
+      "environment": "indoors",
+      "exits": {
+        "north": 8915,
+        "south": 8911,
+        "up": 8913
+      },
+      "position": {
+        "x": 11,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 8913,
+      "name": "Maple Tree Branches",
+      "area": "Holy Grove",
+      "environment": "indoors",
+      "exits": {
+        "down": 8912,
+        "up": 8914
+      },
+      "position": {
+        "x": 11,
+        "y": 5,
+        "z": 1
+      }
+    },
+    {
+      "id": 8950,
+      "name": "A Secluded Path",
+      "area": "Holy Grove",
+      "environment": "forest",
+      "exits": {
+        "north": 8951,
+        "south": 3526
+      },
+      "position": {
+        "x": 9,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 8951,
+      "name": "Holy Grove Clearing",
+      "area": "Holy Grove",
+      "environment": "forest",
+      "exits": {
+        "east": 8904,
+        "south": 8950
+      },
+      "position": {
+        "x": 9,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 11100,
+      "name": "Entrance to the Valley of Dawn",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "north": 11101,
+        "south": 3503
+      },
+      "position": {
+        "x": 6,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 11101,
+      "name": "Inside the Valley of Dawn",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "north": 11102,
+        "south": 11100,
+        "west": 30799
+      },
+      "position": {
+        "x": 6,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 11102,
+      "name": "The South Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11103,
+        "north": 11105,
+        "south": 11101,
+        "west": 11104
+      },
+      "position": {
+        "x": 6,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 11105,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11130,
+        "east": 11106,
+        "north": 11108,
+        "south": 11102,
+        "west": 11107
+      },
+      "position": {
+        "x": 6,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 11107,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11137,
+        "east": 11105,
+        "north": 11110,
+        "south": 11104,
+        "west": 11119
+      },
+      "position": {
+        "x": 5,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 11108,
+      "name": "The Center of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11129,
+        "east": 11109,
+        "north": 11111,
+        "south": 11105,
+        "west": 11110
+      },
+      "position": {
+        "x": 6,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11109,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11133,
+        "east": 11121,
+        "north": 11112,
+        "south": 11106,
+        "west": 11108
+      },
+      "position": {
+        "x": 7,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11110,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11136,
+        "east": 11108,
+        "north": 11113,
+        "south": 11107,
+        "west": 11118
+      },
+      "position": {
+        "x": 5,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11111,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11131,
+        "east": 11112,
+        "north": 11114,
+        "south": 11108,
+        "west": 11113
+      },
+      "position": {
+        "x": 6,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 11112,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11132,
+        "east": 11120,
+        "north": 11115,
+        "south": 11109,
+        "west": 11111
+      },
+      "position": {
+        "x": 7,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 11113,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11135,
+        "east": 11111,
+        "north": 11116,
+        "south": 11110,
+        "west": 11117
+      },
+      "position": {
+        "x": 5,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 11114,
+      "name": "The Northern Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11115,
+        "south": 11111,
+        "west": 11116
+      },
+      "position": {
+        "x": 6,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 11116,
+      "name": "The Northwest Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11114,
+        "south": 11113,
+        "west": 11128
+      },
+      "position": {
+        "x": 5,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 11117,
+      "name": "The Western Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11113,
+        "north": 11128,
+        "south": 11118
+      },
+      "position": {
+        "x": 4,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 11118,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11161,
+        "east": 11110,
+        "north": 11117,
+        "south": 11119,
+        "west": 11123
+      },
+      "position": {
+        "x": 4,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11119,
+      "name": "The Western Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11107,
+        "north": 11118
+      },
+      "position": {
+        "x": 4,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 11120,
+      "name": "The Eastern Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "north": 11127,
+        "south": 11121,
+        "west": 11112
+      },
+      "position": {
+        "x": 8,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 11121,
+      "name": "On Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11124,
+        "north": 11120,
+        "south": 11122,
+        "west": 11109
+      },
+      "position": {
+        "x": 8,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11123,
+      "name": "The Far West Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11118,
+        "west": 28104
+      },
+      "position": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11124,
+      "name": "The Far East Shore of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "up": 7064,
+        "west": 11121
+      },
+      "position": {
+        "x": 9,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 11128,
+      "name": "The Northwest Corner of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "field",
+      "exits": {
+        "east": 11116,
+        "south": 11117
+      },
+      "position": {
+        "x": 4,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 11129,
+      "name": "Inside Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "down": 11138,
+        "east": 11133,
+        "north": 11131,
+        "south": 11130,
+        "up": 11108,
+        "west": 11136
+      },
+      "position": {
+        "x": 6,
+        "y": 3,
+        "z": -1
+      }
+    },
+    {
+      "id": 11130,
+      "name": "Inside Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11134,
+        "north": 11129,
+        "up": 11105,
+        "west": 11137
+      },
+      "position": {
+        "x": 6,
+        "y": 2,
+        "z": -1
+      }
+    },
+    {
+      "id": 11131,
+      "name": "Inside Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11132,
+        "north": 11163,
+        "south": 11129,
+        "up": 11111,
+        "west": 11135
+      },
+      "position": {
+        "x": 6,
+        "y": 4,
+        "z": -1
+      }
+    },
+    {
+      "id": 11135,
+      "name": "Inside Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11131,
+        "south": 11136,
+        "up": 11113
+      },
+      "position": {
+        "x": 5,
+        "y": 4,
+        "z": -1
+      }
+    },
+    {
+      "id": 11136,
+      "name": "Inside Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11129,
+        "north": 11135,
+        "south": 11137,
+        "up": 11110
+      },
+      "position": {
+        "x": 5,
+        "y": 3,
+        "z": -1
+      }
+    },
+    {
+      "id": 11138,
+      "name": "The Bottom of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11143,
+        "north": 11139,
+        "south": 11141,
+        "up": 11129
+      },
+      "position": {
+        "x": 6,
+        "y": 3,
+        "z": -2
+      }
+    },
+    {
+      "id": 11139,
+      "name": "On the Bottom of Haven Lake",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 11140,
+        "south": 11138
+      },
+      "position": {
+        "x": 6,
+        "y": 4,
+        "z": -2
+      }
+    },
+    {
+      "id": 11140,
+      "name": "The Sunken Rowboat",
+      "area": "Haven Lake",
+      "environment": "shallowwater",
+      "exits": {
+        "west": 11139
+      },
+      "position": {
+        "x": 7,
+        "y": 4,
+        "z": -2
+      }
+    },
+    {
+      "id": 11591,
+      "name": "In the Middle of the Gypsy Camp",
+      "area": "Shire of Drachensheim Ext.",
+      "environment": "city",
+      "exits": {
+        "north": 20007
+      },
+      "position": {
+        "x": 18,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 15600,
+      "name": "The lightly wooded forest",
+      "area": "Muddy Pit",
+      "environment": "forest",
+      "exits": {
+        "north": 15601,
+        "south": 6101
+      },
+      "position": {
+        "x": -11,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 15601,
+      "name": "A Large Muddy Pit",
+      "area": "Muddy Pit",
+      "environment": "field",
+      "exits": {
+        "south": 15600
+      },
+      "position": {
+        "x": -11,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 20000,
+      "name": "Entrance to the Shire of Drachensheim",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "east": 20001,
+        "north": 3586
+      },
+      "position": {
+        "x": 15,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 20001,
+      "name": "Path to Drachensheim",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "north": 20002,
+        "west": 20000
+      },
+      "position": {
+        "x": 16,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 20002,
+      "name": "Path to Drachensheim",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "north": 20003,
+        "south": 20001
+      },
+      "position": {
+        "x": 16,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 20003,
+      "name": "Path to Drachensheim",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "east": 20006,
+        "north": 20004,
+        "south": 20002
+      },
+      "position": {
+        "x": 16,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 20004,
+      "name": "Inside a Small Farmhouse",
+      "area": "Shire of Drachensheim",
+      "environment": "indoors",
+      "exits": {
+        "north": 20005,
+        "south": 20003
+      },
+      "position": {
+        "x": 16,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 20005,
+      "name": "Wheat Field",
+      "area": "Shire of Drachensheim",
+      "environment": "field",
+      "exits": {
+        "south": 20004
+      },
+      "position": {
+        "x": 16,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 20006,
+      "name": "Path to Drachensheim",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "east": 20007,
+        "west": 20003
+      },
+      "position": {
+        "x": 17,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 20007,
+      "name": "Path to Drachensheim, Before the Gypsy Camp",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "north": 20008,
+        "south": 11591,
+        "west": 20006
+      },
+      "position": {
+        "x": 18,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 28104,
+      "name": "Grassy Pathway",
+      "area": "Vantage Point",
+      "environment": "forest",
+      "exits": {
+        "east": 11123,
+        "west": 28105
+      },
+      "position": {
+        "x": 2,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 28105,
+      "name": "Grassy Pathway",
+      "area": "Vantage Point",
+      "environment": "forest",
+      "exits": {
+        "east": 28104,
+        "west": 28106
+      },
+      "position": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 28106,
+      "name": "Bend in the Pathway",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "east": 28105,
+        "north": 28107
+      },
+      "position": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 28107,
+      "name": "Pebbled Pathway",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "north": 28108,
+        "south": 28106
+      },
+      "position": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 28108,
+      "name": "Entrance to the Treeline",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "south": 28107,
+        "west": 28109
+      },
+      "position": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 28109,
+      "name": "Pebbled Pathway",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "east": 28108,
+        "west": 28194
+      },
+      "position": {
+        "x": -1,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 28194,
+      "name": "Pebbled Path",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "east": 28109,
+        "north": 28195,
+        "south": 28193
+      },
+      "position": {
+        "x": -2,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 28195,
+      "name": "Pebbled Path",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "east": 28196,
+        "north": 28199,
+        "south": 28194
+      },
+      "position": {
+        "x": -2,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 28196,
+      "name": "Rocky Bottom",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "up": 28197,
+        "west": 28195
+      },
+      "position": {
+        "x": -1,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 28197,
+      "name": "Half-Way Up the Rock",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "down": 28196,
+        "up": 28198
+      },
+      "position": {
+        "x": -1,
+        "y": 6,
+        "z": 1
+      }
+    },
+    {
+      "id": 28198,
+      "name": "Top of the Rock",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "down": 28197
+      },
+      "position": {
+        "x": -1,
+        "y": 6,
+        "z": 2
+      }
+    },
+    {
+      "id": 28199,
+      "name": "End of Path",
+      "area": "Vantage Point",
+      "environment": "indoors",
+      "exits": {
+        "north": 28112,
+        "south": 28195
+      },
+      "position": {
+        "x": -2,
+        "y": 7,
+        "z": 0
+      }
+    },
+    {
+      "id": 29900,
+      "name": "Path to the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "field",
+      "exits": {
+        "north": 29905,
+        "south": 3529,
+        "west": 29901
+      },
+      "position": {
+        "x": 12,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29901,
+      "name": "Stables of the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29900,
+        "north": 29902
+      },
+      "position": {
+        "x": 11,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29902,
+      "name": "Stables of the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29904,
+        "south": 29901,
+        "west": 29903
+      },
+      "position": {
+        "x": 11,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 29903,
+      "name": "Manure Pile",
+      "area": "Laughing Dragon Inn",
+      "environment": "field",
+      "exits": {
+        "east": 29902
+      },
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 29905,
+      "name": "Entryway to the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "field",
+      "exits": {
+        "north": 29906,
+        "south": 29900
+      },
+      "position": {
+        "x": 12,
+        "y": 0,
+        "z": 0
+      },
+      "doors": {
+        "north": [
+          "open north"
+        ]
+      }
+    },
+    {
+      "id": 29906,
+      "name": "Inside the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29908,
+        "north": 29907,
+        "south": 29905
+      },
+      "position": {
+        "x": 12,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29907,
+      "name": "A Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29910,
+        "north": 29909,
+        "south": 29906
+      },
+      "position": {
+        "x": 12,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 29908,
+      "name": "A Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29912,
+        "north": 29910,
+        "west": 29906
+      },
+      "position": {
+        "x": 13,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29910,
+      "name": "A Table in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29913,
+        "north": 29911,
+        "south": 29908,
+        "west": 29907
+      },
+      "position": {
+        "x": 13,
+        "y": 2,
+        "z": 0
+      }
+    }
+  ],
+  "locations": [
+    {
+      "name": "Haven Lake",
+      "from": 701,
+      "to": 11102,
+      "commands": [
+        "s",
+        "s",
+        "e",
+        "e",
+        "e",
+        "e",
+        "e",
+        "e",
+        "n",
+        "n",
+        "n"
+      ]
+    },
+    {
+      "name": "The Laughing Dragon Inn",
+      "from": 701,
+      "to": 29900,
+      "commands": [
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "north"
+      ]
+    },
+    {
+      "name": "Holy Grove",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "north"
+      ],
+      "note": "Levels 1-10"
+    },
+    {
+      "name": "Sacred Heart",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "north"
+      ],
+      "note": "Levels 1-10"
+    },
+    {
+      "name": "Drachensheim",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "south",
+        "south",
+        "south"
+      ],
+      "note": "Levels 10-20"
+    },
+    {
+      "name": "Forgotten Canyon",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "west",
+        "west",
+        "south",
+        "west",
+        "west",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "south"
+      ],
+      "note": "Levels 10-20"
+    },
+    {
+      "name": "British Outposts",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "west",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "west",
+        "read the warning"
+      ],
+      "note": "Levels 15-30"
+    },
+    {
+      "name": "Saint John's [Outside]",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "south",
+        "west",
+        "west",
+        "north",
+        "west",
+        "north",
+        "north"
+      ],
+      "note": "Levels 15-30"
+    },
+    {
+      "name": "Laughing Dragon",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "north",
+        "north"
+      ],
+      "note": "Levels 25-35"
+    },
+    {
+      "name": "Birmingham",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "west",
+        "west",
+        "south",
+        "west",
+        "west",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east"
+      ],
+      "note": "Levels 35-55"
+    },
+    {
+      "name": "Banshee Tower",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "west",
+        "west",
+        "south",
+        "west",
+        "west",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "east",
+        "open south",
+        "south"
+      ],
+      "note": "Levels 20-40"
+    }
+  ]
+}
