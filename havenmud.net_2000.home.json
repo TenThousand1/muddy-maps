@@ -9206,6 +9206,20 @@
       }
     },
     {
+      "id": 30000,
+      "name": "Hallway to the Offices",
+      "area": "Saint John's Ext.",
+      "environment": "indoors",
+      "exits": {
+        "north": 30001
+      },
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
       "id": 30057,
       "name": "A Well Trod Path",
       "area": "Saint John's Ext.",
