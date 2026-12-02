@@ -808,6 +808,32 @@
         "x": 0,
         "y": -3,
         "z": 0
+      },
+      "doors": {
+        "south": [
+          "open abg",
+          "open bag"
+        ]
+      }
+    },
+    {
+      "id": 756,
+      "name": "Alley",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "down": 839,
+        "north": 755
+      },
+      "position": {
+        "x": 0,
+        "y": -4,
+        "z": 0
+      },
+      "doors": {
+        "down": [
+          "open grate"
+        ]
       }
     },
     {
@@ -868,6 +894,98 @@
       },
       "position": {
         "x": 0,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 763,
+      "name": "Crosston Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 762,
+        "west": 764
+      },
+      "position": {
+        "x": -1,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 764,
+      "name": "Crosston Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 763,
+        "west": 765
+      },
+      "position": {
+        "x": -2,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 765,
+      "name": "Crosston Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 764,
+        "west": 788
+      },
+      "position": {
+        "x": -3,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 766,
+      "name": "Crosston Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 767,
+        "north": 796,
+        "west": 762
+      },
+      "position": {
+        "x": 1,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 767,
+      "name": "Crosston Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 768,
+        "west": 766
+      },
+      "position": {
+        "x": 2,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 768,
+      "name": "Intersection of Crosston Steet and Quayside",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 30800,
+        "south": 769,
+        "west": 767
+      },
+      "position": {
+        "x": 3,
         "y": -9,
         "z": 0
       }
@@ -1041,6 +1159,34 @@
       }
     },
     {
+      "id": 788,
+      "name": "A Comfortable Domicile",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 765
+      },
+      "position": {
+        "x": -4,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 796,
+      "name": "A Small Shack",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "south": 766
+      },
+      "position": {
+        "x": 1,
+        "y": -8,
+        "z": 0
+      }
+    },
+    {
       "id": 800,
       "name": "Before an Encampment of the Knights of St John",
       "area": "Chester",
@@ -1116,6 +1262,21 @@
         "x": -1,
         "y": 7,
         "z": 0
+      }
+    },
+    {
+      "id": 839,
+      "name": "In the Sewers",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 838,
+        "up": 756
+      },
+      "position": {
+        "x": 0,
+        "y": -4,
+        "z": -1
       }
     },
     {
@@ -6348,6 +6509,203 @@
       }
     },
     {
+      "id": 29911,
+      "name": "Serving Cart Pen",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29914,
+        "north": 29931,
+        "south": 29910,
+        "west": 29909
+      },
+      "position": {
+        "x": 13,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 29912,
+      "name": "A Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29915,
+        "north": 29913,
+        "west": 29908
+      },
+      "position": {
+        "x": 14,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29913,
+      "name": "Western End of the Banquet Table",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29916,
+        "north": 29914,
+        "south": 29912,
+        "west": 29910
+      },
+      "position": {
+        "x": 14,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 29914,
+      "name": "At the Bar in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29917,
+        "north": 29932,
+        "south": 29913,
+        "west": 29911
+      },
+      "position": {
+        "x": 14,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 29915,
+      "name": "A Message Board at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29918,
+        "north": 29916,
+        "west": 29912
+      },
+      "position": {
+        "x": 15,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29916,
+      "name": "Eastern End of the Banquet Table",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29919,
+        "north": 29917,
+        "south": 29915,
+        "west": 29913
+      },
+      "position": {
+        "x": 15,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 29917,
+      "name": "At the Bar at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29920,
+        "south": 29916,
+        "west": 29914
+      },
+      "position": {
+        "x": 15,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 29918,
+      "name": "A Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29921,
+        "north": 29919,
+        "west": 29915
+      },
+      "position": {
+        "x": 16,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29919,
+      "name": "Table by the Dance Floor",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29922,
+        "north": 29920,
+        "south": 29918,
+        "west": 29916
+      },
+      "position": {
+        "x": 16,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 29920,
+      "name": "At the Bar of the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29923,
+        "north": 29933,
+        "south": 29919,
+        "west": 29917
+      },
+      "position": {
+        "x": 16,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 29921,
+      "name": "A Booth by the Stage",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29924,
+        "north": 29922,
+        "west": 29918
+      },
+      "position": {
+        "x": 17,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 29924,
+      "name": "The Stage at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29925,
+        "west": 29921
+      },
+      "position": {
+        "x": 18,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
       "id": 29930,
       "name": "A Booth at the Laughing Dragon",
       "area": "Laughing Dragon Inn",
@@ -6360,6 +6718,542 @@
       "position": {
         "x": 12,
         "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 29931,
+      "name": "An Open Space in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29932,
+        "north": 29938,
+        "south": 29911,
+        "west": 29930
+      },
+      "position": {
+        "x": 13,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 29932,
+      "name": "At the Bar in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29939,
+        "south": 29914,
+        "west": 29931
+      },
+      "position": {
+        "x": 14,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 29933,
+      "name": "At the Bar of the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29934,
+        "north": 29941,
+        "south": 29920
+      },
+      "position": {
+        "x": 16,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 29934,
+      "name": "The Talent Scout's Table",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29935,
+        "north": 29942,
+        "south": 29923,
+        "west": 29933
+      },
+      "position": {
+        "x": 17,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 29937,
+      "name": "A Corner Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29938,
+        "north": 29952,
+        "south": 29930
+      },
+      "position": {
+        "x": 12,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 29938,
+      "name": "A Table at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29939,
+        "north": 29951,
+        "south": 29931,
+        "west": 29937
+      },
+      "position": {
+        "x": 13,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 29939,
+      "name": "At the Bar in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29940,
+        "north": 29950,
+        "south": 29932,
+        "west": 29938
+      },
+      "position": {
+        "x": 14,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 29940,
+      "name": "At the Bar in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29941,
+        "north": 29949,
+        "west": 29939
+      },
+      "position": {
+        "x": 15,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 29941,
+      "name": "At the Bar in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29942,
+        "north": 29948,
+        "south": 29933,
+        "west": 29940
+      },
+      "position": {
+        "x": 16,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 29942,
+      "name": "A Table at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29943,
+        "north": 29947,
+        "south": 29934,
+        "west": 29941
+      },
+      "position": {
+        "x": 17,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 29949,
+      "name": "The Commoner's Breakfast Table",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29948,
+        "north": 29955,
+        "south": 29940,
+        "west": 29950
+      },
+      "position": {
+        "x": 15,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 29950,
+      "name": "The Waitress Station",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29949,
+        "north": 29954,
+        "south": 29939,
+        "west": 29951
+      },
+      "position": {
+        "x": 14,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 29951,
+      "name": "An Open Walkway in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29950,
+        "north": 29953,
+        "south": 29938,
+        "west": 29952
+      },
+      "position": {
+        "x": 13,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 29952,
+      "name": "An Open Walkway in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29951,
+        "south": 29937,
+        "west": 29958
+      },
+      "position": {
+        "x": 12,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 29953,
+      "name": "The Stove",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29954,
+        "south": 29951
+      },
+      "position": {
+        "x": 13,
+        "y": 7,
+        "z": 0
+      }
+    },
+    {
+      "id": 29954,
+      "name": "A Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29955,
+        "south": 29950,
+        "west": 29953
+      },
+      "position": {
+        "x": 14,
+        "y": 7,
+        "z": 0
+      }
+    },
+    {
+      "id": 29955,
+      "name": "The Hallway to the Rooms at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29956,
+        "north": 29967,
+        "south": 29949,
+        "west": 29954
+      },
+      "position": {
+        "x": 15,
+        "y": 7,
+        "z": 0
+      }
+    },
+    {
+      "id": 29958,
+      "name": "Kitchen of the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29952,
+        "north": 29960,
+        "south": 29959
+      },
+      "position": {
+        "x": 11,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 29964,
+      "name": "The Privy",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29972
+      },
+      "position": {
+        "x": 12,
+        "y": 8,
+        "z": 0
+      }
+    },
+    {
+      "id": 29965,
+      "name": "Room Three",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29973
+      },
+      "position": {
+        "x": 13,
+        "y": 8,
+        "z": 0
+      }
+    },
+    {
+      "id": 29966,
+      "name": "Room One",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29974
+      },
+      "position": {
+        "x": 14,
+        "y": 8,
+        "z": 0
+      }
+    },
+    {
+      "id": 29967,
+      "name": "The Corridor to the Common Rooms in the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29975,
+        "south": 29955
+      },
+      "position": {
+        "x": 15,
+        "y": 8,
+        "z": 0
+      }
+    },
+    {
+      "id": 29972,
+      "name": "End of the Corridor",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29973,
+        "north": 29978,
+        "south": 29964
+      },
+      "position": {
+        "x": 12,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 29973,
+      "name": "Main Hallway to the Rooms",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29974,
+        "north": 29979,
+        "south": 29965,
+        "west": 29972
+      },
+      "position": {
+        "x": 13,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 29974,
+      "name": "Main Hallway to the Rooms",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29975,
+        "north": 29980,
+        "south": 29966,
+        "west": 29973
+      },
+      "position": {
+        "x": 14,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 29975,
+      "name": "Main Hallway to the Rooms",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29976,
+        "north": 29981,
+        "south": 29967,
+        "west": 29974
+      },
+      "position": {
+        "x": 15,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 29976,
+      "name": "End of the Hallway",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29977,
+        "north": 29982,
+        "south": 29983,
+        "west": 29975
+      },
+      "position": {
+        "x": 16,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 29977,
+      "name": "Room Seven",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "west": 29976
+      },
+      "position": {
+        "x": 17,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 29978,
+      "name": "The Privy",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "south": 29972
+      },
+      "position": {
+        "x": 12,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": 29979,
+      "name": "Room Four",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "south": 29973
+      },
+      "position": {
+        "x": 13,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": 29980,
+      "name": "Room Two",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "south": 29974
+      },
+      "position": {
+        "x": 14,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": 29981,
+      "name": "Room Six",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "south": 29975
+      },
+      "position": {
+        "x": 15,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": 29982,
+      "name": "Room Eight",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "south": 29976
+      },
+      "position": {
+        "x": 16,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": 29983,
+      "name": "Room Five",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "north": 29976
+      },
+      "position": {
+        "x": 16,
+        "y": 8,
         "z": 0
       }
     },
