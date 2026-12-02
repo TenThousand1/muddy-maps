@@ -2,16 +2,69 @@
   "version": 1,
   "rooms": [
     {
+      "id": 31,
+      "name": "{GFallen Heroes{x",
+      "area": "Limbo",
+      "environment": "indoors",
+      "exits": {
+        "east": 3700
+      },
+      "position": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
       "id": 200,
       "name": "Before the Outpost",
       "area": "British Outpost",
       "environment": "hills",
       "exits": {
-        "east": 346
+        "east": 346,
+        "north": 201
       },
       "position": {
         "x": -2,
         "y": 13,
+        "z": 0
+      },
+      "doors": {
+        "north": [
+          "open gate"
+        ]
+      }
+    },
+    {
+      "id": 201,
+      "name": "Inside the Border Fort",
+      "area": "British Outpost",
+      "environment": "city",
+      "exits": {
+        "east": 228,
+        "north": 235,
+        "south": 200,
+        "west": 202
+      },
+      "position": {
+        "x": -2,
+        "y": 14,
+        "z": 0
+      }
+    },
+    {
+      "id": 228,
+      "name": "Along the Wall",
+      "area": "British Outpost",
+      "environment": "indoors",
+      "exits": {
+        "east": 227,
+        "north": 241,
+        "west": 201
+      },
+      "position": {
+        "x": -1,
+        "y": 14,
         "z": 0
       }
     },
@@ -357,6 +410,7 @@
       "environment": "city",
       "exits": {
         "east": 714,
+        "south": 747,
         "west": 716
       },
       "position": {
@@ -741,10 +795,25 @@
       "exits": {
         "east": 30850,
         "north": 742,
-        "south": 739
+        "south": 739,
+        "west": 741
       },
       "position": {
         "x": -1,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 741,
+      "name": "An Old House",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 740
+      },
+      "position": {
+        "x": -2,
         "y": 0,
         "z": 0
       }
@@ -779,6 +848,25 @@
         "x": -1,
         "y": 2,
         "z": 0
+      }
+    },
+    {
+      "id": 747,
+      "name": "Middle Class House",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 715
+      },
+      "position": {
+        "x": -3,
+        "y": -3,
+        "z": 0
+      },
+      "doors": {
+        "north": [
+          "open north"
+        ]
       }
     },
     {
@@ -832,7 +920,7 @@
       },
       "doors": {
         "down": [
-          "open grate"
+          "open down"
         ]
       }
     },
@@ -991,6 +1079,53 @@
       }
     },
     {
+      "id": 769,
+      "name": "Quayside",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 768,
+        "south": 770,
+        "west": 795
+      },
+      "position": {
+        "x": 2,
+        "y": -10,
+        "z": 0
+      }
+    },
+    {
+      "id": 770,
+      "name": "Intersection of Midway Street and Quayside",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 769,
+        "south": 774,
+        "west": 771
+      },
+      "position": {
+        "x": 2,
+        "y": -11,
+        "z": 0
+      }
+    },
+    {
+      "id": 771,
+      "name": "Midway Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 770,
+        "west": 772
+      },
+      "position": {
+        "x": 1,
+        "y": -11,
+        "z": 0
+      }
+    },
+    {
       "id": 772,
       "name": "Midway Street",
       "area": "Chester",
@@ -1018,6 +1153,83 @@
       "position": {
         "x": 0,
         "y": -10,
+        "z": 0
+      }
+    },
+    {
+      "id": 774,
+      "name": "Quayside",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 770,
+        "south": 775
+      },
+      "position": {
+        "x": 2,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 775,
+      "name": "Junction of River Road and Quayside",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 774,
+        "west": 776
+      },
+      "position": {
+        "x": 2,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 776,
+      "name": "River Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 775,
+        "south": 797,
+        "west": 777
+      },
+      "position": {
+        "x": 1,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 777,
+      "name": "River Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 776,
+        "south": 791,
+        "west": 778
+      },
+      "position": {
+        "x": 0,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 778,
+      "name": "River Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 777,
+        "west": 779
+      },
+      "position": {
+        "x": -1,
+        "y": -13,
         "z": 0
       }
     },
@@ -1074,7 +1286,8 @@
       "environment": "city",
       "exits": {
         "east": 781,
-        "north": 783
+        "north": 783,
+        "west": 798
       },
       "position": {
         "x": -4,
@@ -1126,6 +1339,11 @@
         "x": -2,
         "y": -12,
         "z": 0
+      },
+      "doors": {
+        "north": [
+          "open sewer"
+        ]
       }
     },
     {
@@ -1173,6 +1391,34 @@
       }
     },
     {
+      "id": 791,
+      "name": "A Gap Between Buildings",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 777
+      },
+      "position": {
+        "x": 0,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 795,
+      "name": "Jezhara's Trinkets and Charms",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 769
+      },
+      "position": {
+        "x": 1,
+        "y": -10,
+        "z": 0
+      }
+    },
+    {
       "id": 796,
       "name": "A Small Shack",
       "area": "Chester",
@@ -1184,6 +1430,41 @@
         "x": 1,
         "y": -8,
         "z": 0
+      }
+    },
+    {
+      "id": 797,
+      "name": "Barrett's Boats",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 776,
+        "south": 5001
+      },
+      "position": {
+        "x": 1,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 798,
+      "name": "Connor's General Store",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 782,
+        "west": 813
+      },
+      "position": {
+        "x": -5,
+        "y": -13,
+        "z": 0
+      },
+      "doors": {
+        "west": [
+          "unlock west"
+        ]
       }
     },
     {
@@ -1265,6 +1546,170 @@
       }
     },
     {
+      "id": 813,
+      "name": "A Dark Hallway",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 798,
+        "west": 814
+      },
+      "position": {
+        "x": -6,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 814,
+      "name": "At The End of a Hallway",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 813,
+        "west": 815
+      },
+      "position": {
+        "x": -7,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 815,
+      "name": "The Pub of the Black Hand",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 814,
+        "north": 831,
+        "south": 816,
+        "west": 825
+      },
+      "position": {
+        "x": -8,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 816,
+      "name": "A Small Back Room in the Pub",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 815
+      },
+      "position": {
+        "x": -8,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 825,
+      "name": "Hallway",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 815,
+        "north": 826,
+        "south": 827,
+        "west": 828
+      },
+      "position": {
+        "x": -9,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 826,
+      "name": "A Room in the Black Hand",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "south": 825
+      },
+      "position": {
+        "x": -9,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 827,
+      "name": "A Room in the Black Hand",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 825
+      },
+      "position": {
+        "x": -9,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 828,
+      "name": "Hallway",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 825,
+        "north": 829,
+        "south": 830
+      },
+      "position": {
+        "x": -10,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 829,
+      "name": "The Royal Room in the Black Hand",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "south": 828
+      },
+      "position": {
+        "x": -10,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 830,
+      "name": "A Room in the Black Hand",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 828
+      },
+      "position": {
+        "x": -10,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 831,
+      "name": "At the Bar in the Black hand",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "south": 815
+      },
+      "position": {
+        "x": -8,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
       "id": 839,
       "name": "In the Sewers",
       "area": "Chester",
@@ -1277,6 +1722,185 @@
         "x": 0,
         "y": -4,
         "z": -1
+      }
+    },
+    {
+      "id": 850,
+      "name": "Torch Lined Path",
+      "area": "Chester",
+      "environment": "forest",
+      "exits": {
+        "east": 742,
+        "west": 851
+      },
+      "position": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "open east"
+        ]
+      }
+    },
+    {
+      "id": 851,
+      "name": "Before a Wooden Bridge",
+      "area": "Chester",
+      "environment": "forest",
+      "exits": {
+        "east": 850,
+        "north": 852,
+        "west": 849
+      },
+      "position": {
+        "x": -3,
+        "y": 1,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "open tree"
+        ]
+      }
+    },
+    {
+      "id": 852,
+      "name": "On a Wooden Bridge",
+      "area": "Chester",
+      "environment": "forest",
+      "exits": {
+        "north": 853,
+        "south": 851
+      },
+      "position": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 853,
+      "name": "Before a Small Castle",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 872,
+        "south": 852
+      },
+      "position": {
+        "x": -3,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 863,
+      "name": "Castle Hall",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 864,
+        "south": 872
+      },
+      "position": {
+        "x": -3,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 864,
+      "name": "Castle Hall",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 869,
+        "south": 863
+      },
+      "position": {
+        "x": -3,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 869,
+      "name": "Castle Hall",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "south": 864
+      },
+      "position": {
+        "x": -3,
+        "y": 7,
+        "z": 0
+      }
+    },
+    {
+      "id": 872,
+      "name": "Entrance to the Castle Hall",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 863,
+        "south": 853
+      },
+      "position": {
+        "x": -3,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 873,
+      "name": "The Iron Lyon",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 874,
+        "west": 742
+      },
+      "position": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "doors": {
+        "west": [
+          "open west"
+        ]
+      }
+    },
+    {
+      "id": 874,
+      "name": "Foyer of the Iron Lyon",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "south": 873
+      },
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 880,
+      "name": "Relaxed Education",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 2300,
+        "west": 3700
+      },
+      "position": {
+        "x": 1,
+        "y": 0,
+        "z": 1
       }
     },
     {
@@ -1866,6 +2490,250 @@
       }
     },
     {
+      "id": 2300,
+      "name": "Welcome to the IC School",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "north": 2301,
+        "west": 880
+      },
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
+      "id": 2301,
+      "name": "Information Room",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "east": 2307,
+        "north": 2315,
+        "south": 2300,
+        "up": 2303,
+        "west": 2302
+      },
+      "position": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 2302,
+      "name": "Races of the Haven",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "down": 2304,
+        "east": 2301,
+        "north": 2305,
+        "south": 2312,
+        "west": 2311
+      },
+      "position": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 2303,
+      "name": "Resources",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "down": 2301
+      },
+      "position": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      }
+    },
+    {
+      "id": 2304,
+      "name": "Numina",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "up": 2302
+      },
+      "position": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 2305,
+      "name": "Vampires/Cainites",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "south": 2302,
+        "west": 2306
+      },
+      "position": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 2306,
+      "name": "Disciplines",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "east": 2305
+      },
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 2307,
+      "name": "Role-playing",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "east": 2308,
+        "west": 2301
+      },
+      "position": {
+        "x": 3,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 2308,
+      "name": "RP Commands Classroom",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "east": 2310,
+        "north": 2309,
+        "west": 2307
+      },
+      "position": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 2309,
+      "name": "Descriptions",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "south": 2308
+      },
+      "position": {
+        "x": 4,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 2310,
+      "name": "Character History Classroom",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "east": 2313,
+        "west": 2308
+      },
+      "position": {
+        "x": 5,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 2311,
+      "name": "Mages",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "east": 2302
+      },
+      "position": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "doors": {
+        "east": [
+          "open wall"
+        ]
+      }
+    },
+    {
+      "id": 2312,
+      "name": "Garou (Werewolves)",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "north": 2302
+      },
+      "position": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
+      "id": 2313,
+      "name": "Description Classroom",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "down": 2314,
+        "west": 2310
+      },
+      "position": {
+        "x": 6,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 2314,
+      "name": "The CS room",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "up": 2313
+      },
+      "position": {
+        "x": 6,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 2315,
+      "name": "Setting of Haven",
+      "area": "IC School",
+      "environment": "indoors",
+      "exits": {
+        "south": 2301
+      },
+      "position": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
       "id": 2500,
       "name": "Path Before an Iron Gate",
       "area": "Saint John's Hospital",
@@ -2011,6 +2879,22 @@
       }
     },
     {
+      "id": 3509,
+      "name": "Virtual Night",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3512,
+        "north": 3506,
+        "south": 3514
+      },
+      "position": {
+        "x": -1,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
       "id": 3510,
       "name": "A Crossroads",
       "area": "Miden'nar",
@@ -2023,6 +2907,22 @@
       "position": {
         "x": -2,
         "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3512,
+      "name": "The Miden'nir",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "north": 3550,
+        "south": 3513,
+        "west": 3509
+      },
+      "position": {
+        "x": 0,
+        "y": -15,
         "z": 0
       }
     },
@@ -2250,6 +3150,193 @@
       }
     },
     {
+      "id": 3570,
+      "name": "The Front of the Inn",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3505,
+        "north": 3571,
+        "south": 3572,
+        "west": 3574
+      },
+      "position": {
+        "x": -3,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 3571,
+      "name": "North of the Inn",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "south": 3570
+      },
+      "position": {
+        "x": -3,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 3572,
+      "name": "South of the Inn",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "north": 3570,
+        "south": 3575,
+        "west": 3573
+      },
+      "position": {
+        "x": -3,
+        "y": -16,
+        "z": 0
+      }
+    },
+    {
+      "id": 3574,
+      "name": "The Dancing Hog",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3570,
+        "north": 3576,
+        "south": 3579,
+        "west": 3577
+      },
+      "position": {
+        "x": -4,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 3575,
+      "name": "The Ambush Point",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "north": 3572,
+        "west": 3581
+      },
+      "position": {
+        "x": -3,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3576,
+      "name": "The Bar in the Dancing Hog",
+      "area": "Miden'nar",
+      "environment": "indoors",
+      "exits": {
+        "south": 3574
+      },
+      "position": {
+        "x": -4,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 3577,
+      "name": "A small stage in the Dancing Hog",
+      "area": "Miden'nar",
+      "environment": "city",
+      "exits": {
+        "east": 3574
+      },
+      "position": {
+        "x": -5,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 3579,
+      "name": "The hallway to the rooms",
+      "area": "Miden'nar",
+      "environment": "indoors",
+      "exits": {
+        "east": 3594,
+        "north": 3574,
+        "west": 3593
+      },
+      "position": {
+        "x": -4,
+        "y": -16,
+        "z": 0
+      },
+      "doors": {
+        "west": [
+          "un w"
+        ]
+      }
+    },
+    {
+      "id": 3581,
+      "name": "On the Trail of the Horsemen",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3575,
+        "west": 3582
+      },
+      "position": {
+        "x": -4,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3582,
+      "name": "On the Trail of the Horsemen",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3581,
+        "south": 3583
+      },
+      "position": {
+        "x": -5,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3583,
+      "name": "On the Trail of the Horsemen",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "north": 3582,
+        "west": 3584
+      },
+      "position": {
+        "x": -5,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
+      "id": 3584,
+      "name": "A Dead End Trail",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3583
+      },
+      "position": {
+        "x": -6,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
       "id": 3585,
       "name": "A Small Game Trail",
       "area": "Miden'nar",
@@ -2277,6 +3364,39 @@
       "position": {
         "x": 15,
         "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 3593,
+      "name": "A Room in The Dancing Hog",
+      "area": "Miden'nar",
+      "environment": "indoors",
+      "exits": {
+        "east": 3579
+      },
+      "position": {
+        "x": -5,
+        "y": -16,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "open e"
+        ]
+      }
+    },
+    {
+      "id": 3594,
+      "name": "A Large Backroom",
+      "area": "Miden'nar",
+      "environment": "indoors",
+      "exits": {
+        "west": 3579
+      },
+      "position": {
+        "x": -3,
+        "y": -16,
         "z": 0
       }
     },
@@ -2353,6 +3473,207 @@
         "x": 47,
         "y": -66,
         "z": 0
+      }
+    },
+    {
+      "id": 3700,
+      "name": "Entrance to the Training Barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "down": 701,
+        "east": 880,
+        "north": 3757,
+        "west": 31
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      }
+    },
+    {
+      "id": 3701,
+      "name": "The Middle of the Courtyard in the Training Barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "south": 3757,
+        "west": 3702
+      },
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 3702,
+      "name": "Inside a Large Building",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "down": 3707,
+        "east": 3701,
+        "north": 3703,
+        "south": 3705,
+        "up": 3708,
+        "west": 3704
+      },
+      "position": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 3703,
+      "name": "A Hallway In the Large Building",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "north": 3709,
+        "south": 3702
+      },
+      "position": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      }
+    },
+    {
+      "id": 3704,
+      "name": "A small Room at the Rear of the Building",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "east": 3702
+      },
+      "position": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      }
+    },
+    {
+      "id": 3705,
+      "name": "A Small Room in the Training Barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "north": 3702
+      },
+      "position": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 3707,
+      "name": "A Small Basement in the Training barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "up": 3702
+      },
+      "position": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3708,
+      "name": "A Small Attic In the Training Barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "down": 3702
+      },
+      "position": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      }
+    },
+    {
+      "id": 3709,
+      "name": "A Building in the Training Barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "down": 3710,
+        "south": 3703,
+        "west": 3711
+      },
+      "position": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      }
+    },
+    {
+      "id": 3710,
+      "name": "A Small Room",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "up": 3709
+      },
+      "position": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 3711,
+      "name": "A Small Room in the Wall of the Barracks",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "down": 3712,
+        "east": 3709
+      },
+      "position": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      }
+    },
+    {
+      "id": 3712,
+      "name": "The Gauntlet",
+      "area": "Training Barracks",
+      "environment": "indoors",
+      "exits": {
+        "down": 3717,
+        "east": 3716,
+        "north": 3713,
+        "south": 3715,
+        "up": 3711,
+        "west": 3714
+      },
+      "position": {
+        "x": -2,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 3757,
+      "name": "Inside the Training Barracks",
+      "area": "Training Barracks",
+      "environment": "city",
+      "exits": {
+        "north": 3701,
+        "south": 3700
+      },
+      "position": {
+        "x": 0,
+        "y": 1,
+        "z": 1
       }
     },
     {
@@ -3580,6 +4901,84 @@
       }
     },
     {
+      "id": 4898,
+      "name": "Neverending Sands",
+      "area": "Trading Routes",
+      "environment": "desert",
+      "exits": {
+        "east": 4899,
+        "west": 4897
+      },
+      "position": {
+        "x": -1,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 4899,
+      "name": "Neverending Sands",
+      "area": "Trading Routes",
+      "environment": "desert",
+      "exits": {
+        "east": 5001,
+        "west": 4898
+      },
+      "position": {
+        "x": 0,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 5001,
+      "name": "Sands of Sorrow",
+      "area": "Sands of Sorrow",
+      "environment": "desert",
+      "exits": {
+        "east": 5002,
+        "north": 797,
+        "west": 4899
+      },
+      "position": {
+        "x": 1,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 5002,
+      "name": "Sands of Sorrow",
+      "area": "Sands of Sorrow",
+      "environment": "desert",
+      "exits": {
+        "east": 5003,
+        "north": 5008,
+        "west": 5001
+      },
+      "position": {
+        "x": 2,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 5003,
+      "name": "Sands of Sorrow",
+      "area": "Sands of Sorrow",
+      "environment": "desert",
+      "exits": {
+        "east": 5004,
+        "south": 5017,
+        "west": 5002
+      },
+      "position": {
+        "x": 3,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
       "id": 6000,
       "name": "The edge of the forest",
       "area": "Haon Dor Forest",
@@ -3830,6 +5229,396 @@
         "x": 9,
         "y": 4,
         "z": 1
+      }
+    },
+    {
+      "id": 7900,
+      "name": "Village Entrance",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7901,
+        "west": 2209
+      },
+      "position": {
+        "x": 1,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 7901,
+      "name": "High Road",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7902,
+        "south": 28097,
+        "west": 7900
+      },
+      "position": {
+        "x": 2,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 7902,
+      "name": "High Road",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7903,
+        "north": 28096,
+        "south": 28095,
+        "west": 7901
+      },
+      "position": {
+        "x": 3,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 7903,
+      "name": "High Road",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7907,
+        "south": 7905,
+        "west": 7902
+      },
+      "position": {
+        "x": 4,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 7904,
+      "name": "Junction at the Bullring",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7906,
+        "north": 7911,
+        "west": 7905
+      },
+      "position": {
+        "x": 5,
+        "y": -29,
+        "z": 0
+      }
+    },
+    {
+      "id": 7905,
+      "name": "Southern Bullring",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7904,
+        "north": 7903
+      },
+      "position": {
+        "x": 4,
+        "y": -29,
+        "z": 0
+      }
+    },
+    {
+      "id": 7907,
+      "name": "Entrance to the Tavern",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "north": 7913,
+        "west": 7903
+      },
+      "position": {
+        "x": 5,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 7911,
+      "name": "Market Street",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "north": 7912,
+        "south": 7904
+      },
+      "position": {
+        "x": 5,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 7912,
+      "name": "Market Street",
+      "area": "Birmingham",
+      "environment": "city",
+      "exits": {
+        "east": 7916,
+        "north": 7919,
+        "south": 7911,
+        "west": 7915
+      },
+      "position": {
+        "x": 5,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 7913,
+      "name": "Tables by the Fireplace",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "south": 7907,
+        "west": 7937
+      },
+      "position": {
+        "x": 5,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 7919,
+      "name": "Market Street",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "north": 7923,
+        "south": 7912
+      },
+      "position": {
+        "x": 5,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 7923,
+      "name": "Market Street",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7924,
+        "north": 7925,
+        "south": 7919,
+        "west": 7922
+      },
+      "position": {
+        "x": 5,
+        "y": -25,
+        "z": 0
+      }
+    },
+    {
+      "id": 7925,
+      "name": "Saint Martin Way",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7927,
+        "north": 7962,
+        "south": 7923,
+        "west": 7926
+      },
+      "position": {
+        "x": 5,
+        "y": -24,
+        "z": 0
+      }
+    },
+    {
+      "id": 7927,
+      "name": "Saint Martin Way",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7993,
+        "north": 7929,
+        "west": 7925
+      },
+      "position": {
+        "x": 6,
+        "y": -24,
+        "z": 0
+      }
+    },
+    {
+      "id": 7929,
+      "name": "Saint Martin Way",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "north": 7932,
+        "south": 7927
+      },
+      "position": {
+        "x": 6,
+        "y": -23,
+        "z": 0
+      }
+    },
+    {
+      "id": 7930,
+      "name": "Saint Martin Way",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7931,
+        "south": 7928
+      },
+      "position": {
+        "x": 4,
+        "y": -22,
+        "z": 0
+      }
+    },
+    {
+      "id": 7931,
+      "name": "Saint Martin Way",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7932,
+        "north": 7933,
+        "west": 7930
+      },
+      "position": {
+        "x": 5,
+        "y": -22,
+        "z": 0
+      }
+    },
+    {
+      "id": 7932,
+      "name": "Saint Martin Way",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "south": 7929,
+        "west": 7931
+      },
+      "position": {
+        "x": 6,
+        "y": -22,
+        "z": 0
+      }
+    },
+    {
+      "id": 7933,
+      "name": "High Road and Bullring",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7954,
+        "north": 7934,
+        "south": 7931,
+        "west": 7945
+      },
+      "position": {
+        "x": 5,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 7934,
+      "name": "High Road",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 28078,
+        "north": 7935,
+        "south": 7933,
+        "west": 28079
+      },
+      "position": {
+        "x": 5,
+        "y": -20,
+        "z": 0
+      }
+    },
+    {
+      "id": 7937,
+      "name": "Back Tables",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7913
+      },
+      "position": {
+        "x": 4,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 7953,
+      "name": "Northern Bullring",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7952,
+        "west": 7954
+      },
+      "position": {
+        "x": 7,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 7954,
+      "name": "Northern Bullring",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "east": 7953,
+        "west": 7933
+      },
+      "position": {
+        "x": 6,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 7962,
+      "name": "Entrance to St. Martin",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "north": 7963,
+        "south": 7925
+      },
+      "position": {
+        "x": 5,
+        "y": -23,
+        "z": 0
+      }
+    },
+    {
+      "id": 7993,
+      "name": "A House",
+      "area": "Birmingham",
+      "environment": "indoors",
+      "exits": {
+        "west": 7927
+      },
+      "position": {
+        "x": 7,
+        "y": -24,
+        "z": 0
       }
     },
     {
@@ -6117,6 +7906,165 @@
       }
     },
     {
+      "id": 27600,
+      "name": "Path Into the Mountains",
+      "area": "Monastery",
+      "environment": "indoors",
+      "exits": {
+        "east": 27601,
+        "west": 346
+      },
+      "position": {
+        "x": 0,
+        "y": 13,
+        "z": 0
+      }
+    },
+    {
+      "id": 27601,
+      "name": "Path Into the Mountains",
+      "area": "Monastery",
+      "environment": "indoors",
+      "exits": {
+        "north": 27602,
+        "west": 27600
+      },
+      "position": {
+        "x": 1,
+        "y": 13,
+        "z": 0
+      }
+    },
+    {
+      "id": 27602,
+      "name": "Path Into the Mountains",
+      "area": "Monastery",
+      "environment": "indoors",
+      "exits": {
+        "east": 27603,
+        "south": 27601
+      },
+      "position": {
+        "x": 1,
+        "y": 14,
+        "z": 0
+      }
+    },
+    {
+      "id": 27603,
+      "name": "Path Into the Mountains",
+      "area": "Monastery",
+      "environment": "indoors",
+      "exits": {
+        "north": 27604,
+        "west": 27602
+      },
+      "position": {
+        "x": 2,
+        "y": 14,
+        "z": 0
+      }
+    },
+    {
+      "id": 27604,
+      "name": "Path Into the Mountains",
+      "area": "Monastery",
+      "environment": "indoors",
+      "exits": {
+        "south": 27603,
+        "up": 27605
+      },
+      "position": {
+        "x": 2,
+        "y": 15,
+        "z": 0
+      }
+    },
+    {
+      "id": 27605,
+      "name": "Cresting the Ridge",
+      "area": "Monastery",
+      "environment": "indoors",
+      "exits": {
+        "down": 27604
+      },
+      "position": {
+        "x": 2,
+        "y": 15,
+        "z": 1
+      }
+    },
+    {
+      "id": 28078,
+      "name": "A Small Merchant Home",
+      "area": "Birmingham Ext",
+      "environment": "indoors",
+      "exits": {
+        "west": 7934
+      },
+      "position": {
+        "x": 6,
+        "y": -20,
+        "z": 0
+      }
+    },
+    {
+      "id": 28079,
+      "name": "A Small Merchant Home",
+      "area": "Birmingham Ext",
+      "environment": "indoors",
+      "exits": {
+        "east": 7934
+      },
+      "position": {
+        "x": 4,
+        "y": -20,
+        "z": 0
+      }
+    },
+    {
+      "id": 28095,
+      "name": "A Small House",
+      "area": "Birmingham Ext",
+      "environment": "indoors",
+      "exits": {
+        "north": 7902
+      },
+      "position": {
+        "x": 3,
+        "y": -29,
+        "z": 0
+      }
+    },
+    {
+      "id": 28096,
+      "name": "A Small House",
+      "area": "Birmingham Ext",
+      "environment": "indoors",
+      "exits": {
+        "south": 7902
+      },
+      "position": {
+        "x": 3,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 28097,
+      "name": "A Small House",
+      "area": "Birmingham Ext",
+      "environment": "indoors",
+      "exits": {
+        "north": 7901
+      },
+      "position": {
+        "x": 2,
+        "y": -29,
+        "z": 0
+      }
+    },
+    {
       "id": 28104,
       "name": "Grassy Pathway",
       "area": "Vantage Point",
@@ -7270,6 +9218,723 @@
         "x": -16,
         "y": -2,
         "z": 0
+      }
+    },
+    {
+      "id": 30400,
+      "name": "Under the Store",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "west": 30404
+      },
+      "position": {
+        "x": 59,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30401,
+      "name": "Murderer's Row",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "north": 30402
+      },
+      "position": {
+        "x": 69,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30402,
+      "name": "Murderer's Row",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "east": 30403,
+        "south": 30401
+      },
+      "position": {
+        "x": 69,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30403,
+      "name": "Murderer's Row",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "west": 30402
+      },
+      "position": {
+        "x": 70,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30404,
+      "name": "The Intersection",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "east": 30400,
+        "south": 30411,
+        "west": 30405
+      },
+      "position": {
+        "x": 58,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30405,
+      "name": "Rogue's Circle",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "down": 30405,
+        "east": 30405,
+        "north": 30406,
+        "south": 30405,
+        "up": 30405,
+        "west": 30405
+      },
+      "position": {
+        "x": 64,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30406,
+      "name": "Rogue's Circle",
+      "area": "Den of Thieves",
+      "environment": "indoors",
+      "exits": {
+        "down": 30407,
+        "east": 30405,
+        "north": 30405,
+        "south": 30405,
+        "up": 30405,
+        "west": 30405
+      },
+      "position": {
+        "x": 64,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30800,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30813,
+        "north": 30801,
+        "south": 768,
+        "west": 30812
+      },
+      "position": {
+        "x": 3,
+        "y": -8,
+        "z": 0
+      }
+    },
+    {
+      "id": 30801,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30857,
+        "north": 30802,
+        "south": 30800
+      },
+      "position": {
+        "x": 3,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 30802,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30803,
+        "south": 30801
+      },
+      "position": {
+        "x": 3,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 30803,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30804,
+        "south": 30802,
+        "west": 30819
+      },
+      "position": {
+        "x": 3,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 30804,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30854,
+        "north": 30805,
+        "south": 30803
+      },
+      "position": {
+        "x": 3,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 30805,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30806,
+        "south": 30804
+      },
+      "position": {
+        "x": 3,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 30806,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30807,
+        "south": 30805
+      },
+      "position": {
+        "x": 3,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 30807,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30808,
+        "south": 30806
+      },
+      "position": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30808,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30809,
+        "south": 30807
+      },
+      "position": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30809,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30851,
+        "north": 30810,
+        "south": 30808
+      },
+      "position": {
+        "x": 3,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30810,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30811,
+        "south": 30809
+      },
+      "position": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 30811,
+      "name": "A Dirt Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "south": 30810
+      },
+      "position": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 30812,
+      "name": "The Public Well",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30800
+      },
+      "position": {
+        "x": 2,
+        "y": -8,
+        "z": 0
+      }
+    },
+    {
+      "id": 30813,
+      "name": "The Hanged Man",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "south": 30814,
+        "up": 30832,
+        "west": 30800
+      },
+      "position": {
+        "x": 4,
+        "y": -8,
+        "z": 0
+      }
+    },
+    {
+      "id": 30814,
+      "name": "The Back Room",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30815,
+        "north": 30813
+      },
+      "position": {
+        "x": 4,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 30815,
+      "name": "The privy",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30814
+      },
+      "position": {
+        "x": 5,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 30817,
+      "name": "Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30823,
+        "south": 30821
+      },
+      "position": {
+        "x": 1,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 30819,
+      "name": "A Small Shack",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "down": 30820,
+        "east": 30803
+      },
+      "position": {
+        "x": 2,
+        "y": -5,
+        "z": 0
+      },
+      "doors": {
+        "down": [
+          "open down",
+          "open down"
+        ]
+      }
+    },
+    {
+      "id": 30820,
+      "name": "A Small Cellar",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "up": 30819
+      },
+      "position": {
+        "x": 2,
+        "y": -5,
+        "z": -1
+      }
+    },
+    {
+      "id": 30821,
+      "name": "Veggie Stand",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "north": 30817
+      },
+      "position": {
+        "x": 1,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 30822,
+      "name": "A Gravel Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30824,
+        "west": 30823
+      },
+      "position": {
+        "x": 3,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 30823,
+      "name": "A Gravel Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30822,
+        "north": 709,
+        "west": 30817
+      },
+      "position": {
+        "x": 2,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 30832,
+      "name": "A narrow hall",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "down": 30813,
+        "east": 30834,
+        "south": 30833,
+        "west": 30835
+      },
+      "position": {
+        "x": 4,
+        "y": -8,
+        "z": 1
+      }
+    },
+    {
+      "id": 30833,
+      "name": "A narrow hall",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30836,
+        "north": 30832,
+        "west": 30837
+      },
+      "position": {
+        "x": 4,
+        "y": -9,
+        "z": 1
+      }
+    },
+    {
+      "id": 30834,
+      "name": "An upstairs room",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30832
+      },
+      "position": {
+        "x": 5,
+        "y": -8,
+        "z": 1
+      }
+    },
+    {
+      "id": 30835,
+      "name": "An upstairs room",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30832
+      },
+      "position": {
+        "x": 3,
+        "y": -8,
+        "z": 1
+      }
+    },
+    {
+      "id": 30836,
+      "name": "An upstairs room",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30833
+      },
+      "position": {
+        "x": 5,
+        "y": -9,
+        "z": 1
+      }
+    },
+    {
+      "id": 30837,
+      "name": "An upstairs room",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30833
+      },
+      "position": {
+        "x": 3,
+        "y": -9,
+        "z": 1
+      }
+    },
+    {
+      "id": 30849,
+      "name": "A Cobbled Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30848,
+        "west": 30850
+      },
+      "position": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30850,
+      "name": "A Cobbled Street",
+      "area": "Chester Extension",
+      "environment": "city",
+      "exits": {
+        "east": 30849,
+        "north": 30859,
+        "west": 740
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 30851,
+      "name": "A Small Home",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30853,
+        "up": 30852,
+        "west": 30809
+      },
+      "position": {
+        "x": 4,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30852,
+      "name": "A Small Bedroom",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "down": 30851
+      },
+      "position": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      }
+    },
+    {
+      "id": 30853,
+      "name": "A Small Yard",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30851
+      },
+      "position": {
+        "x": 5,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 30854,
+      "name": "Viktor's Powder Shop",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30804
+      },
+      "position": {
+        "x": 4,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 30857,
+      "name": "A Dark Alley",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30858,
+        "west": 30801
+      },
+      "position": {
+        "x": 4,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 30858,
+      "name": "A Dark Alley",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30857
+      },
+      "position": {
+        "x": 5,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 30859,
+      "name": "The Eden Foyer",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "east": 30861,
+        "north": 30860,
+        "south": 30850
+      },
+      "position": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "open east"
+        ]
+      }
+    },
+    {
+      "id": 30860,
+      "name": "The Eden Ballroom",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "south": 30859
+      },
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "doors": {
+        "south": [
+          "open south"
+        ]
+      }
+    },
+    {
+      "id": 30861,
+      "name": "The Eden Theatre",
+      "area": "Chester Extension",
+      "environment": "indoors",
+      "exits": {
+        "west": 30859
+      },
+      "position": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "doors": {
+        "west": [
+          "open west",
+          "open wall"
+        ]
       }
     }
   ],
