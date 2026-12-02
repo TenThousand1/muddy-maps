@@ -2,6 +2,120 @@
   "version": 1,
   "rooms": [
     {
+      "id": 200,
+      "name": "Before the Outpost",
+      "area": "British Outpost",
+      "environment": "hills",
+      "exits": {
+        "east": 346
+      },
+      "position": {
+        "x": -2,
+        "y": 13,
+        "z": 0
+      }
+    },
+    {
+      "id": 300,
+      "name": "Path in the plains",
+      "area": "Northern Britain",
+      "environment": "field",
+      "exits": {
+        "east": 301,
+        "north": 315,
+        "south": 804,
+        "west": 316
+      },
+      "position": {
+        "x": -1,
+        "y": 8,
+        "z": 0
+      }
+    },
+    {
+      "id": 315,
+      "name": "Gallow hill",
+      "area": "Northern Britain",
+      "environment": "hills",
+      "exits": {
+        "east": 303,
+        "north": 320,
+        "south": 300,
+        "west": 318
+      },
+      "position": {
+        "x": -1,
+        "y": 9,
+        "z": 0
+      }
+    },
+    {
+      "id": 320,
+      "name": "Grassy plains",
+      "area": "Northern Britain",
+      "environment": "hills",
+      "exits": {
+        "east": 305,
+        "north": 322,
+        "south": 315,
+        "west": 319
+      },
+      "position": {
+        "x": -1,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": 322,
+      "name": "Grassy foothills",
+      "area": "Northern Britain",
+      "environment": "hills",
+      "exits": {
+        "north": 324,
+        "south": 320,
+        "west": 330
+      },
+      "position": {
+        "x": -1,
+        "y": 11,
+        "z": 0
+      }
+    },
+    {
+      "id": 324,
+      "name": "The steep foothills",
+      "area": "Northern Britain",
+      "environment": "hills",
+      "exits": {
+        "east": 325,
+        "north": 346,
+        "south": 322,
+        "west": 323
+      },
+      "position": {
+        "x": -1,
+        "y": 12,
+        "z": 0
+      }
+    },
+    {
+      "id": 346,
+      "name": "Nearing the Mountains",
+      "area": "Northern Britain",
+      "environment": "hills",
+      "exits": {
+        "east": 27600,
+        "south": 324,
+        "west": 200
+      },
+      "position": {
+        "x": -1,
+        "y": 13,
+        "z": 0
+      }
+    },
+    {
       "id": 700,
       "name": "Chester's City Square",
       "area": "Chester",
@@ -620,6 +734,54 @@
       }
     },
     {
+      "id": 740,
+      "name": "Northern Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 30850,
+        "north": 742,
+        "south": 739
+      },
+      "position": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 742,
+      "name": "Northern Wanderer's Way",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 873,
+        "north": 743,
+        "south": 740,
+        "west": 850
+      },
+      "position": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "id": 743,
+      "name": "The North Gate of Chester",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "north": 800,
+        "south": 742
+      },
+      "position": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      }
+    },
+    {
       "id": 754,
       "name": "At the Bar in the Hidden Dragon Pub",
       "area": "Chester",
@@ -875,6 +1037,84 @@
       "position": {
         "x": -2,
         "y": -11,
+        "z": 0
+      }
+    },
+    {
+      "id": 800,
+      "name": "Before an Encampment of the Knights of St John",
+      "area": "Chester",
+      "environment": "field",
+      "exits": {
+        "east": 31805,
+        "north": 801,
+        "south": 743
+      },
+      "position": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
+      "id": 801,
+      "name": "A Dirt Path in an Encampment",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 802,
+        "south": 800
+      },
+      "position": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 802,
+      "name": "A Dirt Path in an Encampment",
+      "area": "Chester",
+      "environment": "field",
+      "exits": {
+        "north": 803,
+        "south": 801,
+        "west": 806
+      },
+      "position": {
+        "x": -1,
+        "y": 5,
+        "z": 0
+      }
+    },
+    {
+      "id": 803,
+      "name": "A Dirt Path in an Encampment",
+      "area": "Chester",
+      "environment": "field",
+      "exits": {
+        "east": 811,
+        "north": 804,
+        "south": 802
+      },
+      "position": {
+        "x": -1,
+        "y": 6,
+        "z": 0
+      }
+    },
+    {
+      "id": 804,
+      "name": "A Dirt Path in an Encampment",
+      "area": "Chester",
+      "environment": "field",
+      "exits": {
+        "north": 300,
+        "south": 803
+      },
+      "position": {
+        "x": -1,
+        "y": 7,
         "z": 0
       }
     },
@@ -1465,6 +1705,71 @@
       }
     },
     {
+      "id": 2500,
+      "name": "Path Before an Iron Gate",
+      "area": "Saint John's Hospital",
+      "environment": "field",
+      "exits": {
+        "north": 2501,
+        "south": 30057
+      },
+      "position": {
+        "x": -16,
+        "y": -1,
+        "z": 0
+      },
+      "doors": {
+        "north": [
+          "open gate"
+        ]
+      }
+    },
+    {
+      "id": 2501,
+      "name": "Entrance to St John's Hospital",
+      "area": "Saint John's Hospital",
+      "environment": "field",
+      "exits": {
+        "east": 30040,
+        "south": 2500,
+        "west": 2503
+      },
+      "position": {
+        "x": -16,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 2503,
+      "name": "Cobblestone Path on the Hospital Grounds",
+      "area": "Saint John's Hospital",
+      "environment": "field",
+      "exits": {
+        "east": 2501,
+        "west": 2547
+      },
+      "position": {
+        "x": -17,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 2547,
+      "name": "Cobblestone Path on the Hospital Grounds",
+      "area": "Saint John's Hospital",
+      "environment": "field",
+      "exits": {
+        "east": 2503
+      },
+      "position": {
+        "x": -18,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
       "id": 3502,
       "name": "The Great Highway",
       "area": "Miden'nar",
@@ -1556,6 +1861,39 @@
       },
       "position": {
         "x": -2,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3513,
+      "name": "The Miden'nir",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "north": 3512,
+        "south": 15700,
+        "west": 3514
+      },
+      "position": {
+        "x": 0,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3514,
+      "name": "Deep Forest",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3513,
+        "north": 3509,
+        "south": 3517,
+        "west": 3510
+      },
+      "position": {
+        "x": -1,
         "y": -17,
         "z": 0
       }
@@ -3176,6 +3514,100 @@
       }
     },
     {
+      "id": 6102,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6101,
+        "west": 6103
+      },
+      "position": {
+        "x": -12,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6103,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6102,
+        "north": 6150,
+        "south": 6108
+      },
+      "position": {
+        "x": -13,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 6108,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "north": 6103,
+        "south": 6107,
+        "west": 6109
+      },
+      "position": {
+        "x": -13,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 6109,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6108,
+        "south": 6156,
+        "west": 6110
+      },
+      "position": {
+        "x": -14,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 6110,
+      "name": "A narrow trail through the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "east": 6109,
+        "north": 6144,
+        "south": 6111
+      },
+      "position": {
+        "x": -15,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 6144,
+      "name": "A small path in the deep, dark forest",
+      "area": "Haon Dor Forest",
+      "environment": "forest",
+      "exits": {
+        "south": 6110,
+        "west": 30057
+      },
+      "position": {
+        "x": -15,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
       "id": 7064,
       "name": "Foyer to the Toreador Mansion",
       "area": "New Clan Halls",
@@ -4705,10 +5137,30 @@
       "area": "Shire of Drachensheim Ext.",
       "environment": "city",
       "exits": {
+        "east": 11592,
         "north": 20007
       },
       "position": {
         "x": 18,
+        "y": -4,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "open flap"
+        ]
+      }
+    },
+    {
+      "id": 11592,
+      "name": "Inside an Abandoned Tent",
+      "area": "Shire of Drachensheim Ext.",
+      "environment": "indoors",
+      "exits": {
+        "west": 11591
+      },
+      "position": {
+        "x": 19,
         "y": -4,
         "z": 0
       }
@@ -4813,6 +5265,66 @@
       "position": {
         "x": -11,
         "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 15700,
+      "name": "Entrance to the Banshee Tower",
+      "area": "Banshee Tower",
+      "environment": "indoors",
+      "exits": {
+        "north": 3513,
+        "south": 15701
+      },
+      "position": {
+        "x": 0,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
+      "id": 15701,
+      "name": "The Screaming Corridor",
+      "area": "Banshee Tower",
+      "environment": "indoors",
+      "exits": {
+        "north": 15700,
+        "south": 15702
+      },
+      "position": {
+        "x": 0,
+        "y": -19,
+        "z": 0
+      }
+    },
+    {
+      "id": 15702,
+      "name": "The Weeping Tower",
+      "area": "Banshee Tower",
+      "environment": "indoors",
+      "exits": {
+        "east": 15703,
+        "north": 15701
+      },
+      "position": {
+        "x": 0,
+        "y": -20,
+        "z": 0
+      }
+    },
+    {
+      "id": 15703,
+      "name": "The Weeping Hallway",
+      "area": "Banshee Tower",
+      "environment": "indoors",
+      "exits": {
+        "east": 15704,
+        "west": 15702
+      },
+      "position": {
+        "x": 1,
+        "y": -20,
         "z": 0
       }
     },
@@ -4934,6 +5446,22 @@
       "position": {
         "x": 18,
         "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 20008,
+      "name": "Path to Drachensheim",
+      "area": "Shire of Drachensheim",
+      "environment": "hills",
+      "exits": {
+        "east": 11593,
+        "north": 20009,
+        "south": 20007
+      },
+      "position": {
+        "x": 18,
+        "y": -2,
         "z": 0
       }
     },
@@ -5787,6 +6315,22 @@
       }
     },
     {
+      "id": 29909,
+      "name": "A Waitress Station at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29911,
+        "north": 29930,
+        "south": 29907
+      },
+      "position": {
+        "x": 12,
+        "y": 3,
+        "z": 0
+      }
+    },
+    {
       "id": 29910,
       "name": "A Table in the Laughing Dragon",
       "area": "Laughing Dragon Inn",
@@ -5800,6 +6344,37 @@
       "position": {
         "x": 13,
         "y": 2,
+        "z": 0
+      }
+    },
+    {
+      "id": 29930,
+      "name": "A Booth at the Laughing Dragon",
+      "area": "Laughing Dragon Inn",
+      "environment": "indoors",
+      "exits": {
+        "east": 29931,
+        "north": 29937,
+        "south": 29909
+      },
+      "position": {
+        "x": 12,
+        "y": 4,
+        "z": 0
+      }
+    },
+    {
+      "id": 30057,
+      "name": "A Well Trod Path",
+      "area": "Saint John's Ext.",
+      "environment": "field",
+      "exits": {
+        "east": 6144,
+        "north": 2500
+      },
+      "position": {
+        "x": -16,
+        "y": -2,
         "z": 0
       }
     }
