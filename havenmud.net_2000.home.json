@@ -679,6 +679,206 @@
       }
     },
     {
+      "id": 761,
+      "name": "Inner Gate",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 727,
+        "south": 762
+      },
+      "position": {
+        "x": 0,
+        "y": -8,
+        "z": 0
+      }
+    },
+    {
+      "id": 762,
+      "name": "Crosston Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 766,
+        "north": 761,
+        "south": 773,
+        "west": 763
+      },
+      "position": {
+        "x": 0,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 772,
+      "name": "Midway Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 771,
+        "north": 773,
+        "west": 786
+      },
+      "position": {
+        "x": 0,
+        "y": -11,
+        "z": 0
+      }
+    },
+    {
+      "id": 773,
+      "name": "An Alley Between Buildings",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 762,
+        "south": 772
+      },
+      "position": {
+        "x": 0,
+        "y": -10,
+        "z": 0
+      }
+    },
+    {
+      "id": 779,
+      "name": "Bridgegate",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 778,
+        "south": 780,
+        "west": 781
+      },
+      "position": {
+        "x": -2,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 780,
+      "name": "Bridge over The River Dee",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "north": 779,
+        "south": 3505
+      },
+      "position": {
+        "x": -2,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 781,
+      "name": "River Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 779,
+        "west": 782
+      },
+      "position": {
+        "x": -3,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 782,
+      "name": "River Road",
+      "area": "Chester",
+      "environment": "city",
+      "exits": {
+        "east": 781,
+        "north": 783
+      },
+      "position": {
+        "x": -4,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 783,
+      "name": "An Alley",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 784,
+        "south": 782
+      },
+      "position": {
+        "x": -4,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 784,
+      "name": "An Alley",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 785,
+        "west": 783
+      },
+      "position": {
+        "x": -3,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 785,
+      "name": "An Alley",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "down": 7014,
+        "north": 787,
+        "west": 784
+      },
+      "position": {
+        "x": -2,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 786,
+      "name": "Midway Steet",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 772,
+        "west": 787
+      },
+      "position": {
+        "x": -1,
+        "y": -11,
+        "z": 0
+      }
+    },
+    {
+      "id": 787,
+      "name": "Midway Street",
+      "area": "Chester",
+      "environment": "indoors",
+      "exits": {
+        "east": 786,
+        "south": 785
+      },
+      "position": {
+        "x": -2,
+        "y": -11,
+        "z": 0
+      }
+    },
+    {
       "id": 896,
       "name": "Chester Jail",
       "area": "Chester",
@@ -689,6 +889,578 @@
       "position": {
         "x": -2,
         "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 2200,
+      "name": "Exiting Chester",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 2201,
+        "north": 3521
+      },
+      "position": {
+        "x": -2,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 2201,
+      "name": "A South-Eastern Path",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 2202,
+        "west": 2200
+      },
+      "position": {
+        "x": -1,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 2202,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "south": 2203,
+        "west": 2201
+      },
+      "position": {
+        "x": 0,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 2203,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2202,
+        "south": 2204
+      },
+      "position": {
+        "x": 0,
+        "y": -22,
+        "z": 0
+      }
+    },
+    {
+      "id": 2204,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2203,
+        "south": 2205
+      },
+      "position": {
+        "x": 0,
+        "y": -23,
+        "z": 0
+      }
+    },
+    {
+      "id": 2205,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2204,
+        "south": 2206
+      },
+      "position": {
+        "x": 0,
+        "y": -24,
+        "z": 0
+      }
+    },
+    {
+      "id": 2206,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2205,
+        "south": 2207
+      },
+      "position": {
+        "x": 0,
+        "y": -25,
+        "z": 0
+      }
+    },
+    {
+      "id": 2207,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2206,
+        "south": 2208
+      },
+      "position": {
+        "x": 0,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 2208,
+      "name": "Nearing Birmingham",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2207,
+        "south": 2209,
+        "west": 2241
+      },
+      "position": {
+        "x": 0,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 2209,
+      "name": "Birmingham Market Town",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 7900,
+        "north": 2208,
+        "south": 2210
+      },
+      "position": {
+        "x": 0,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
+      "id": 2210,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2209,
+        "south": 2211
+      },
+      "position": {
+        "x": 0,
+        "y": -29,
+        "z": 0
+      }
+    },
+    {
+      "id": 2211,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2210,
+        "south": 2212
+      },
+      "position": {
+        "x": 0,
+        "y": -30,
+        "z": 0
+      }
+    },
+    {
+      "id": 2212,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2211,
+        "south": 2213
+      },
+      "position": {
+        "x": 0,
+        "y": -31,
+        "z": 0
+      }
+    },
+    {
+      "id": 2213,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2212,
+        "south": 2214
+      },
+      "position": {
+        "x": 0,
+        "y": -32,
+        "z": 0
+      }
+    },
+    {
+      "id": 2214,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2213,
+        "south": 2215
+      },
+      "position": {
+        "x": 0,
+        "y": -33,
+        "z": 0
+      }
+    },
+    {
+      "id": 2215,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 2216,
+        "north": 2214
+      },
+      "position": {
+        "x": 0,
+        "y": -34,
+        "z": 0
+      }
+    },
+    {
+      "id": 2216,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 2217,
+        "west": 2215
+      },
+      "position": {
+        "x": 1,
+        "y": -34,
+        "z": 0
+      }
+    },
+    {
+      "id": 2217,
+      "name": "Heathlands",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "south": 2218,
+        "west": 2216
+      },
+      "position": {
+        "x": 2,
+        "y": -34,
+        "z": 0
+      }
+    },
+    {
+      "id": 2218,
+      "name": "Nearing Dover",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 10205,
+        "north": 2217
+      },
+      "position": {
+        "x": 2,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 2219,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "south": 2220,
+        "west": 10256
+      },
+      "position": {
+        "x": 34,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 2220,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2219,
+        "south": 2221
+      },
+      "position": {
+        "x": 34,
+        "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 2221,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2220,
+        "south": 2222
+      },
+      "position": {
+        "x": 34,
+        "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 2222,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2221,
+        "south": 2223
+      },
+      "position": {
+        "x": 34,
+        "y": -5,
+        "z": 0
+      }
+    },
+    {
+      "id": 2223,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2222,
+        "south": 2224
+      },
+      "position": {
+        "x": 34,
+        "y": -6,
+        "z": 0
+      }
+    },
+    {
+      "id": 2224,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2223,
+        "south": 2225
+      },
+      "position": {
+        "x": 34,
+        "y": -7,
+        "z": 0
+      }
+    },
+    {
+      "id": 2225,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2224,
+        "south": 2226
+      },
+      "position": {
+        "x": 34,
+        "y": -8,
+        "z": 0
+      }
+    },
+    {
+      "id": 2226,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2225,
+        "south": 2227
+      },
+      "position": {
+        "x": 34,
+        "y": -9,
+        "z": 0
+      }
+    },
+    {
+      "id": 2227,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2226,
+        "south": 2228
+      },
+      "position": {
+        "x": 34,
+        "y": -10,
+        "z": 0
+      }
+    },
+    {
+      "id": 2228,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2227,
+        "south": 2229
+      },
+      "position": {
+        "x": 34,
+        "y": -11,
+        "z": 0
+      }
+    },
+    {
+      "id": 2229,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2228,
+        "south": 2230
+      },
+      "position": {
+        "x": 34,
+        "y": -12,
+        "z": 0
+      }
+    },
+    {
+      "id": 2230,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2229,
+        "south": 2231
+      },
+      "position": {
+        "x": 34,
+        "y": -13,
+        "z": 0
+      }
+    },
+    {
+      "id": 2231,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2230,
+        "south": 2232
+      },
+      "position": {
+        "x": 34,
+        "y": -14,
+        "z": 0
+      }
+    },
+    {
+      "id": 2232,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "east": 2233,
+        "north": 2231
+      },
+      "position": {
+        "x": 34,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 2233,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "south": 2234,
+        "west": 2232
+      },
+      "position": {
+        "x": 35,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 2234,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2233,
+        "south": 2235
+      },
+      "position": {
+        "x": 35,
+        "y": -16,
+        "z": 0
+      }
+    },
+    {
+      "id": 2235,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2234,
+        "south": 2236
+      },
+      "position": {
+        "x": 35,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 2236,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2235,
+        "south": 2237
+      },
+      "position": {
+        "x": 35,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
+      "id": 2237,
+      "name": "A Cobblestone Pathway",
+      "area": "English Crossroads",
+      "environment": "field",
+      "exits": {
+        "north": 2236,
+        "south": 4767
+      },
+      "position": {
+        "x": 35,
+        "y": -19,
         "z": 0
       }
     },
@@ -720,6 +1492,121 @@
       "position": {
         "x": 6,
         "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 3505,
+      "name": "Outside the South Gate",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3506,
+        "north": 780,
+        "south": 3507,
+        "west": 3570
+      },
+      "position": {
+        "x": -2,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 3506,
+      "name": "Virtual Night",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3550,
+        "south": 3509,
+        "west": 3505
+      },
+      "position": {
+        "x": -1,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 3507,
+      "name": "The Miden'nir",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "north": 3505,
+        "south": 3510,
+        "west": 3508
+      },
+      "position": {
+        "x": -2,
+        "y": -16,
+        "z": 0
+      }
+    },
+    {
+      "id": 3510,
+      "name": "A Crossroads",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3514,
+        "north": 3507,
+        "south": 3516
+      },
+      "position": {
+        "x": -2,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 3516,
+      "name": "Muddy Ground",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3517,
+        "north": 3510,
+        "south": 3519,
+        "west": 3515
+      },
+      "position": {
+        "x": -2,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
+      "id": 3519,
+      "name": "The Dark Path",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3520,
+        "north": 3516,
+        "south": 3521
+      },
+      "position": {
+        "x": -2,
+        "y": -19,
+        "z": 0
+      }
+    },
+    {
+      "id": 3521,
+      "name": "Carnage",
+      "area": "Miden'nar",
+      "environment": "forest",
+      "exits": {
+        "east": 3523,
+        "north": 3519,
+        "south": 2200,
+        "west": 3522
+      },
+      "position": {
+        "x": -2,
+        "y": -20,
         "z": 0
       }
     },
@@ -848,6 +1735,22 @@
       }
     },
     {
+      "id": 3550,
+      "name": "At The Foot of The Mountains",
+      "area": "Miden'nar",
+      "environment": "mountain",
+      "exits": {
+        "east": 27200,
+        "south": 3512,
+        "west": 3506
+      },
+      "position": {
+        "x": 0,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
       "id": 3585,
       "name": "A Small Game Trail",
       "area": "Miden'nar",
@@ -875,6 +1778,81 @@
       "position": {
         "x": 15,
         "y": -4,
+        "z": 0
+      }
+    },
+    {
+      "id": 3606,
+      "name": "A Cobblestone Pathway",
+      "area": "European Trade-routes",
+      "environment": "field",
+      "exits": {
+        "east": 3607,
+        "west": 4716
+      },
+      "position": {
+        "x": 43,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 3607,
+      "name": "A Cobblestone Pathway",
+      "area": "European Trade-routes",
+      "environment": "field",
+      "exits": {
+        "east": 3608,
+        "west": 3606
+      },
+      "position": {
+        "x": 44,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 3608,
+      "name": "A Cobblestone Pathway",
+      "area": "European Trade-routes",
+      "environment": "field",
+      "exits": {
+        "east": 3609,
+        "west": 3607
+      },
+      "position": {
+        "x": 45,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 3609,
+      "name": "A Cobblestone Pathway",
+      "area": "European Trade-routes",
+      "environment": "field",
+      "exits": {
+        "east": 3610,
+        "west": 3608
+      },
+      "position": {
+        "x": 46,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 3610,
+      "name": "A Cobblestone Pathway",
+      "area": "European Trade-routes",
+      "environment": "field",
+      "exits": {
+        "east": 29493,
+        "west": 3609
+      },
+      "position": {
+        "x": 47,
+        "y": -66,
         "z": 0
       }
     },
@@ -1235,6 +2213,874 @@
       }
     },
     {
+      "id": 4671,
+      "name": "{yCobblestone Crossroads{x",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4670,
+        "north": 4672,
+        "south": 4699,
+        "west": 9425
+      },
+      "position": {
+        "x": 48,
+        "y": -54,
+        "z": 0
+      }
+    },
+    {
+      "id": 4672,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4673,
+        "south": 4671,
+        "west": 9424
+      },
+      "position": {
+        "x": 48,
+        "y": -53,
+        "z": 0
+      }
+    },
+    {
+      "id": 4673,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4674,
+        "south": 4672,
+        "west": 9423
+      },
+      "position": {
+        "x": 48,
+        "y": -52,
+        "z": 0
+      }
+    },
+    {
+      "id": 4674,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9091,
+        "north": 4675,
+        "south": 4673,
+        "west": 9422
+      },
+      "position": {
+        "x": 48,
+        "y": -51,
+        "z": 0
+      }
+    },
+    {
+      "id": 4675,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9082,
+        "north": 4676,
+        "south": 4674,
+        "west": 9421
+      },
+      "position": {
+        "x": 48,
+        "y": -50,
+        "z": 0
+      }
+    },
+    {
+      "id": 4676,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9073,
+        "north": 4677,
+        "south": 4675,
+        "west": 9420
+      },
+      "position": {
+        "x": 48,
+        "y": -49,
+        "z": 0
+      }
+    },
+    {
+      "id": 4677,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9064,
+        "north": 9054,
+        "south": 4676,
+        "west": 4678
+      },
+      "position": {
+        "x": 48,
+        "y": -48,
+        "z": 0
+      }
+    },
+    {
+      "id": 4678,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4677,
+        "north": 4679,
+        "south": 9420,
+        "west": 9418
+      },
+      "position": {
+        "x": 47,
+        "y": -48,
+        "z": 0
+      }
+    },
+    {
+      "id": 4679,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9054,
+        "north": 4680,
+        "south": 4678,
+        "west": 9417
+      },
+      "position": {
+        "x": 47,
+        "y": -47,
+        "z": 0
+      }
+    },
+    {
+      "id": 4680,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9046,
+        "north": 4681,
+        "south": 4679,
+        "west": 9416
+      },
+      "position": {
+        "x": 47,
+        "y": -46,
+        "z": 0
+      }
+    },
+    {
+      "id": 4681,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9036,
+        "north": 4682,
+        "south": 4680,
+        "west": 9415
+      },
+      "position": {
+        "x": 47,
+        "y": -45,
+        "z": 0
+      }
+    },
+    {
+      "id": 4682,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9027,
+        "north": 4683,
+        "south": 4681,
+        "west": 9414
+      },
+      "position": {
+        "x": 47,
+        "y": -44,
+        "z": 0
+      }
+    },
+    {
+      "id": 4683,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9018,
+        "north": 4684,
+        "south": 4682,
+        "west": 9413
+      },
+      "position": {
+        "x": 47,
+        "y": -43,
+        "z": 0
+      }
+    },
+    {
+      "id": 4684,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9009,
+        "north": 4685,
+        "south": 4683,
+        "west": 9412
+      },
+      "position": {
+        "x": 47,
+        "y": -42,
+        "z": 0
+      }
+    },
+    {
+      "id": 4685,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9008,
+        "north": 4686,
+        "south": 4684,
+        "west": 9411
+      },
+      "position": {
+        "x": 47,
+        "y": -41,
+        "z": 0
+      }
+    },
+    {
+      "id": 4686,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "south": 4685,
+        "west": 4687
+      },
+      "position": {
+        "x": 47,
+        "y": -40,
+        "z": 0
+      }
+    },
+    {
+      "id": 4687,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4686,
+        "north": 4688,
+        "south": 9411,
+        "west": 9428
+      },
+      "position": {
+        "x": 46,
+        "y": -40,
+        "z": 0
+      }
+    },
+    {
+      "id": 4688,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4689,
+        "south": 4687,
+        "west": 9427
+      },
+      "position": {
+        "x": 46,
+        "y": -39,
+        "z": 0
+      }
+    },
+    {
+      "id": 4689,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4690,
+        "south": 4688,
+        "west": 9400
+      },
+      "position": {
+        "x": 46,
+        "y": -38,
+        "z": 0
+      }
+    },
+    {
+      "id": 4690,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9309,
+        "north": 9990,
+        "south": 4689,
+        "west": 4691
+      },
+      "position": {
+        "x": 46,
+        "y": -37,
+        "z": 0
+      }
+    },
+    {
+      "id": 4691,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4690,
+        "north": 9991,
+        "south": 9400,
+        "west": 4692
+      },
+      "position": {
+        "x": 45,
+        "y": -37,
+        "z": 0
+      }
+    },
+    {
+      "id": 4692,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4691,
+        "north": 9993,
+        "south": 9399,
+        "west": 4693
+      },
+      "position": {
+        "x": 44,
+        "y": -37,
+        "z": 0
+      }
+    },
+    {
+      "id": 4693,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4692,
+        "north": 4694,
+        "south": 9398,
+        "west": 9396
+      },
+      "position": {
+        "x": 43,
+        "y": -37,
+        "z": 0
+      }
+    },
+    {
+      "id": 4694,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9993,
+        "north": 4695,
+        "south": 4693,
+        "west": 9395
+      },
+      "position": {
+        "x": 43,
+        "y": -36,
+        "z": 0
+      }
+    },
+    {
+      "id": 4695,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 9994,
+        "north": 9997,
+        "south": 4694,
+        "west": 4696
+      },
+      "position": {
+        "x": 43,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 4696,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4695,
+        "north": 9995,
+        "south": 9395,
+        "west": 10817
+      },
+      "position": {
+        "x": 42,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 4699,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4671,
+        "south": 4700,
+        "west": 9426
+      },
+      "position": {
+        "x": 48,
+        "y": -55,
+        "z": 0
+      }
+    },
+    {
+      "id": 4700,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4699,
+        "west": 4701
+      },
+      "position": {
+        "x": 48,
+        "y": -56,
+        "z": 0
+      }
+    },
+    {
+      "id": 4701,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4700,
+        "north": 9426,
+        "west": 4702
+      },
+      "position": {
+        "x": 47,
+        "y": -56,
+        "z": 0
+      }
+    },
+    {
+      "id": 4702,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4701,
+        "north": 9443,
+        "south": 4703,
+        "west": 10465
+      },
+      "position": {
+        "x": 46,
+        "y": -56,
+        "z": 0
+      }
+    },
+    {
+      "id": 4703,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4702,
+        "south": 4704,
+        "west": 10461
+      },
+      "position": {
+        "x": 46,
+        "y": -57,
+        "z": 0
+      }
+    },
+    {
+      "id": 4704,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4703,
+        "south": 4705,
+        "west": 10462
+      },
+      "position": {
+        "x": 46,
+        "y": -58,
+        "z": 0
+      }
+    },
+    {
+      "id": 4705,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4704,
+        "south": 4706,
+        "west": 10463
+      },
+      "position": {
+        "x": 46,
+        "y": -59,
+        "z": 0
+      }
+    },
+    {
+      "id": 4706,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4705,
+        "west": 4707
+      },
+      "position": {
+        "x": 46,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 4707,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4706,
+        "north": 10463,
+        "west": 4708
+      },
+      "position": {
+        "x": 45,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 4708,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4707,
+        "north": 10459,
+        "west": 4709
+      },
+      "position": {
+        "x": 44,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 4709,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4708,
+        "north": 10455,
+        "west": 4710
+      },
+      "position": {
+        "x": 43,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 4710,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4709,
+        "north": 10451,
+        "south": 4711,
+        "west": 10368
+      },
+      "position": {
+        "x": 42,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 4711,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4710,
+        "south": 4712,
+        "west": 10475
+      },
+      "position": {
+        "x": 42,
+        "y": -61,
+        "z": 0
+      }
+    },
+    {
+      "id": 4712,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4711,
+        "south": 4713,
+        "west": 10482
+      },
+      "position": {
+        "x": 42,
+        "y": -62,
+        "z": 0
+      }
+    },
+    {
+      "id": 4713,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4712,
+        "south": 4714,
+        "west": 10483
+      },
+      "position": {
+        "x": 42,
+        "y": -63,
+        "z": 0
+      }
+    },
+    {
+      "id": 4714,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4713,
+        "south": 4715,
+        "west": 10484
+      },
+      "position": {
+        "x": 42,
+        "y": -64,
+        "z": 0
+      }
+    },
+    {
+      "id": 4715,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "north": 4714,
+        "south": 4716,
+        "west": 10485
+      },
+      "position": {
+        "x": 42,
+        "y": -65,
+        "z": 0
+      }
+    },
+    {
+      "id": 4716,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 3606,
+        "north": 4715,
+        "west": 4717
+      },
+      "position": {
+        "x": 42,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 4767,
+      "name": "{yCobbestone Intersection{x",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 4766,
+        "north": 2237,
+        "south": 4768
+      },
+      "position": {
+        "x": 35,
+        "y": -20,
+        "z": 0
+      }
+    },
+    {
+      "id": 4768,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29306,
+        "north": 4767,
+        "south": 4769
+      },
+      "position": {
+        "x": 35,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 4769,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29305,
+        "north": 4768,
+        "south": 4770
+      },
+      "position": {
+        "x": 35,
+        "y": -22,
+        "z": 0
+      }
+    },
+    {
+      "id": 4770,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29304,
+        "north": 4769,
+        "south": 4771
+      },
+      "position": {
+        "x": 35,
+        "y": -23,
+        "z": 0
+      }
+    },
+    {
+      "id": 4771,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29303,
+        "north": 4770,
+        "south": 4772
+      },
+      "position": {
+        "x": 35,
+        "y": -24,
+        "z": 0
+      }
+    },
+    {
+      "id": 4772,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29302,
+        "north": 4771,
+        "south": 4773
+      },
+      "position": {
+        "x": 35,
+        "y": -25,
+        "z": 0
+      }
+    },
+    {
+      "id": 4773,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29301,
+        "north": 4772,
+        "south": 4774
+      },
+      "position": {
+        "x": 35,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 4774,
+      "name": "A Cobblestone Pathway",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29300,
+        "north": 4773,
+        "south": 4775
+      },
+      "position": {
+        "x": 35,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 4775,
+      "name": "Nearing Paris",
+      "area": "Trading Routes",
+      "environment": "field",
+      "exits": {
+        "east": 29299,
+        "north": 4774,
+        "south": 10808
+      },
+      "position": {
+        "x": 35,
+        "y": -28,
+        "z": 0
+      }
+    },
+    {
       "id": 6000,
       "name": "The edge of the forest",
       "area": "Haon Dor Forest",
@@ -1546,6 +3392,826 @@
       "position": {
         "x": 9,
         "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 10200,
+      "name": "Dover Port Proper",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 10207,
+        "north": 10201,
+        "south": 10214,
+        "west": 10206
+      },
+      "position": {
+        "x": 3,
+        "y": -40,
+        "z": 0
+      }
+    },
+    {
+      "id": 10201,
+      "name": "Dover Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "north": 10202,
+        "south": 10200
+      },
+      "position": {
+        "x": 3,
+        "y": -39,
+        "z": 0
+      }
+    },
+    {
+      "id": 10202,
+      "name": "Dover Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "north": 10203,
+        "south": 10201
+      },
+      "position": {
+        "x": 3,
+        "y": -38,
+        "z": 0
+      }
+    },
+    {
+      "id": 10203,
+      "name": "Dover Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "north": 10204,
+        "south": 10202
+      },
+      "position": {
+        "x": 3,
+        "y": -37,
+        "z": 0
+      }
+    },
+    {
+      "id": 10204,
+      "name": "Dover Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "north": 10205,
+        "south": 10203
+      },
+      "position": {
+        "x": 3,
+        "y": -36,
+        "z": 0
+      }
+    },
+    {
+      "id": 10205,
+      "name": "Entrance To Dover",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "north": 10288,
+        "south": 10204,
+        "west": 2218
+      },
+      "position": {
+        "x": 3,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 10214,
+      "name": "Dover Port Proper",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "north": 10200,
+        "south": 14000
+      },
+      "position": {
+        "x": 3,
+        "y": -41,
+        "z": 0
+      }
+    },
+    {
+      "id": 10217,
+      "name": "The Dock of Calais",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 10248,
+        "north": 14004
+      },
+      "position": {
+        "x": 28,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 10248,
+      "name": "Calais Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 10251,
+        "west": 10217
+      },
+      "position": {
+        "x": 29,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 10251,
+      "name": "Calais Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 10252,
+        "west": 10248
+      },
+      "position": {
+        "x": 30,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 10252,
+      "name": "Calais Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 10253,
+        "west": 10251
+      },
+      "position": {
+        "x": 31,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 10253,
+      "name": "Calais Road",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 10256,
+        "west": 10252
+      },
+      "position": {
+        "x": 32,
+        "y": -2,
+        "z": 0
+      }
+    },
+    {
+      "id": 10256,
+      "name": "Outer Gates",
+      "area": "Dover and Calais",
+      "environment": "city",
+      "exits": {
+        "east": 2219,
+        "north": 10263,
+        "south": 10264,
+        "west": 10253
+      },
+      "position": {
+        "x": 33,
+        "y": -2,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "open gate"
+        ]
+      }
+    },
+    {
+      "id": 10808,
+      "name": "The Northern Gate",
+      "area": "Paris",
+      "environment": "city",
+      "exits": {
+        "east": 10809,
+        "north": 4775,
+        "south": 11065,
+        "west": 10807
+      },
+      "position": {
+        "x": 35,
+        "y": -29,
+        "z": 0
+      }
+    },
+    {
+      "id": 10817,
+      "name": "The Eastern Gate of Paris",
+      "area": "Paris",
+      "environment": "city",
+      "exits": {
+        "east": 4696,
+        "north": 10816,
+        "south": 10818,
+        "west": 11063
+      },
+      "position": {
+        "x": 41,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 10902,
+      "name": "Ankeny Road",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10901,
+        "south": 10903,
+        "west": 10977
+      },
+      "position": {
+        "x": 52,
+        "y": -65,
+        "z": 0
+      }
+    },
+    {
+      "id": 10903,
+      "name": "Ankeny Road",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "north": 10902,
+        "west": 10904
+      },
+      "position": {
+        "x": 52,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 10904,
+      "name": "Ankeny Road",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10903,
+        "north": 10977,
+        "west": 10905
+      },
+      "position": {
+        "x": 51,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 10905,
+      "name": "Ankeny Road",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10904,
+        "north": 10978,
+        "west": 10906
+      },
+      "position": {
+        "x": 50,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 10906,
+      "name": "Intersection of Briel Avenue and Ankeny Way",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10905,
+        "north": 10907
+      },
+      "position": {
+        "x": 49,
+        "y": -66,
+        "z": 0
+      }
+    },
+    {
+      "id": 10907,
+      "name": "Briel Avenue",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10978,
+        "north": 10908,
+        "south": 10906
+      },
+      "position": {
+        "x": 49,
+        "y": -65,
+        "z": 0
+      }
+    },
+    {
+      "id": 10908,
+      "name": "The Western Gate of Geneva",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10976,
+        "north": 10909,
+        "south": 10907,
+        "west": 29481
+      },
+      "position": {
+        "x": 49,
+        "y": -64,
+        "z": 0
+      }
+    },
+    {
+      "id": 10909,
+      "name": "Briel Avenue",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "north": 10910,
+        "south": 10908
+      },
+      "position": {
+        "x": 49,
+        "y": -63,
+        "z": 0
+      }
+    },
+    {
+      "id": 10910,
+      "name": "Briel Avenue",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "north": 10911,
+        "south": 10909
+      },
+      "position": {
+        "x": 49,
+        "y": -62,
+        "z": 0
+      }
+    },
+    {
+      "id": 10911,
+      "name": "Briel Avenue",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10983,
+        "north": 10912,
+        "south": 10910
+      },
+      "position": {
+        "x": 49,
+        "y": -61,
+        "z": 0
+      },
+      "doors": {
+        "east": [
+          "un e"
+        ]
+      }
+    },
+    {
+      "id": 10912,
+      "name": "Intersection of Caspari Way and Briel Avenue",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10913,
+        "south": 10911
+      },
+      "position": {
+        "x": 49,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 10913,
+      "name": "Intersection of Caspari Way and Farner Way",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10914,
+        "north": 10934,
+        "west": 10912
+      },
+      "position": {
+        "x": 50,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 10914,
+      "name": "Caspari Way",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10915,
+        "north": 10954,
+        "west": 10913
+      },
+      "position": {
+        "x": 51,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 10915,
+      "name": "Caspari Way",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10916,
+        "north": 10955,
+        "south": 10981,
+        "west": 10914
+      },
+      "position": {
+        "x": 52,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 10916,
+      "name": "Intersection of Gadient Street and Caspari Way",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10917,
+        "south": 10935,
+        "west": 10915
+      },
+      "position": {
+        "x": 53,
+        "y": -60,
+        "z": 0
+      }
+    },
+    {
+      "id": 10934,
+      "name": "Farner Way",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10954,
+        "north": 10933,
+        "south": 10913
+      },
+      "position": {
+        "x": 50,
+        "y": -59,
+        "z": 0
+      }
+    },
+    {
+      "id": 10935,
+      "name": "Gadient Street",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10961,
+        "north": 10916,
+        "south": 10936,
+        "west": 10981
+      },
+      "position": {
+        "x": 53,
+        "y": -61,
+        "z": 0
+      }
+    },
+    {
+      "id": 10936,
+      "name": "Gadient Street",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10964,
+        "north": 10935,
+        "south": 10937,
+        "west": 10997
+      },
+      "position": {
+        "x": 53,
+        "y": -62,
+        "z": 0
+      }
+    },
+    {
+      "id": 10954,
+      "name": "The Millinery Shop",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "south": 10914,
+        "west": 10934
+      },
+      "position": {
+        "x": 51,
+        "y": -59,
+        "z": 0
+      }
+    },
+    {
+      "id": 10955,
+      "name": "The Gambling House",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "south": 10915
+      },
+      "position": {
+        "x": 52,
+        "y": -59,
+        "z": 0
+      }
+    },
+    {
+      "id": 10961,
+      "name": "Geneva's City Square",
+      "area": "Geneva",
+      "environment": "city",
+      "exits": {
+        "east": 10962,
+        "north": 10917,
+        "south": 10964,
+        "west": 10935
+      },
+      "position": {
+        "x": 54,
+        "y": -61,
+        "z": 0
+      }
+    },
+    {
+      "id": 10977,
+      "name": "A Small Home",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "east": 10902,
+        "south": 10904
+      },
+      "position": {
+        "x": 51,
+        "y": -65,
+        "z": 0
+      }
+    },
+    {
+      "id": 10978,
+      "name": "A Small Home",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "south": 10905,
+        "west": 10907
+      },
+      "position": {
+        "x": 50,
+        "y": -65,
+        "z": 0
+      }
+    },
+    {
+      "id": 10981,
+      "name": "A Small Home",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "east": 10935,
+        "north": 10915
+      },
+      "position": {
+        "x": 52,
+        "y": -61,
+        "z": 0
+      }
+    },
+    {
+      "id": 10983,
+      "name": "Sofia's Domicile",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "west": 10911
+      },
+      "position": {
+        "x": 50,
+        "y": -61,
+        "z": 0
+      }
+    },
+    {
+      "id": 10997,
+      "name": "Within the Abbey",
+      "area": "Geneva",
+      "environment": "indoors",
+      "exits": {
+        "east": 10936,
+        "south": 10998,
+        "west": 10996
+      },
+      "position": {
+        "x": 52,
+        "y": -62,
+        "z": 0
+      }
+    },
+    {
+      "id": 11031,
+      "name": "East Square",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "east": 11063,
+        "north": 11035,
+        "south": 11028,
+        "west": 11032
+      },
+      "position": {
+        "x": 39,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 11035,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "north": 11036,
+        "south": 11031
+      },
+      "position": {
+        "x": 39,
+        "y": -34,
+        "z": 0
+      }
+    },
+    {
+      "id": 11036,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "north": 11037,
+        "south": 11035
+      },
+      "position": {
+        "x": 39,
+        "y": -33,
+        "z": 0
+      }
+    },
+    {
+      "id": 11037,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "north": 11038,
+        "south": 11036
+      },
+      "position": {
+        "x": 39,
+        "y": -32,
+        "z": 0
+      }
+    },
+    {
+      "id": 11038,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "south": 11037,
+        "west": 11039
+      },
+      "position": {
+        "x": 39,
+        "y": -31,
+        "z": 0
+      }
+    },
+    {
+      "id": 11039,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "east": 11038,
+        "west": 11040
+      },
+      "position": {
+        "x": 38,
+        "y": -31,
+        "z": 0
+      }
+    },
+    {
+      "id": 11040,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "east": 11039,
+        "west": 11041
+      },
+      "position": {
+        "x": 37,
+        "y": -31,
+        "z": 0
+      }
+    },
+    {
+      "id": 11041,
+      "name": "Peasant's Pass",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "east": 11040,
+        "west": 11042
+      },
+      "position": {
+        "x": 36,
+        "y": -31,
+        "z": 0
+      }
+    },
+    {
+      "id": 11042,
+      "name": "North Square",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "east": 11041,
+        "north": 11065,
+        "west": 11043
+      },
+      "position": {
+        "x": 35,
+        "y": -31,
+        "z": 0
+      }
+    },
+    {
+      "id": 11063,
+      "name": "The Eastern Gate of Paris",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "east": 10817,
+        "west": 11031
+      },
+      "position": {
+        "x": 40,
+        "y": -35,
+        "z": 0
+      }
+    },
+    {
+      "id": 11065,
+      "name": "The Northern Gate of Paris",
+      "area": "Paris Extension",
+      "environment": "city",
+      "exits": {
+        "north": 10808,
+        "south": 11042
+      },
+      "position": {
+        "x": 35,
+        "y": -30,
         "z": 0
       }
     },
@@ -2048,6 +4714,80 @@
       }
     },
     {
+      "id": 14000,
+      "name": "Dover Port",
+      "area": "Global Ports",
+      "environment": "indoors",
+      "exits": {
+        "east": 14012,
+        "north": 10214,
+        "south": 14001,
+        "west": 14002
+      },
+      "position": {
+        "x": 3,
+        "y": -42,
+        "z": 0
+      }
+    },
+    {
+      "id": 14002,
+      "name": "Boarding for Calais",
+      "area": "Global Ports",
+      "environment": "city",
+      "exits": {
+        "east": 14000
+      },
+      "position": {
+        "x": 2,
+        "y": -42,
+        "z": 0
+      }
+    },
+    {
+      "id": 14003,
+      "name": "Dover - Calais",
+      "area": "Global Ports",
+      "environment": "indoors",
+      "exits": {},
+      "position": {
+        "x": 23,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "id": 14004,
+      "name": "The Docks of Calais",
+      "area": "Global Ports",
+      "environment": "indoors",
+      "exits": {
+        "east": 14006,
+        "north": 14005,
+        "south": 10217,
+        "west": 14013
+      },
+      "position": {
+        "x": 28,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "id": 14005,
+      "name": "Calais Landing",
+      "area": "Global Ports",
+      "environment": "indoors",
+      "exits": {
+        "south": 14004
+      },
+      "position": {
+        "x": 28,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
       "id": 15600,
       "name": "The lightly wooded forest",
       "area": "Muddy Pit",
@@ -2194,6 +4934,496 @@
       "position": {
         "x": 18,
         "y": -3,
+        "z": 0
+      }
+    },
+    {
+      "id": 27200,
+      "name": "Southern Trail",
+      "area": "Forgotten Canyon",
+      "environment": "hills",
+      "exits": {
+        "south": 27201,
+        "west": 3512
+      },
+      "position": {
+        "x": 1,
+        "y": -15,
+        "z": 0
+      }
+    },
+    {
+      "id": 27201,
+      "name": "End of the Dock",
+      "area": "Forgotten Canyon",
+      "environment": "field",
+      "exits": {
+        "east": 27202,
+        "north": 27200
+      },
+      "position": {
+        "x": 1,
+        "y": -16,
+        "z": 0
+      }
+    },
+    {
+      "id": 27202,
+      "name": "Calm Sea",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27203,
+        "south": 27205,
+        "west": 27201
+      },
+      "position": {
+        "x": 2,
+        "y": -16,
+        "z": 0
+      }
+    },
+    {
+      "id": 27205,
+      "name": "Calm Sea",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27206,
+        "north": 27202,
+        "south": 27208
+      },
+      "position": {
+        "x": 2,
+        "y": -17,
+        "z": 0
+      }
+    },
+    {
+      "id": 27208,
+      "name": "Calm Sea",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27209,
+        "north": 27205
+      },
+      "position": {
+        "x": 2,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
+      "id": 27209,
+      "name": "Entrance to River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27210,
+        "north": 27206,
+        "south": 27211,
+        "west": 27208
+      },
+      "position": {
+        "x": 3,
+        "y": -18,
+        "z": 0
+      }
+    },
+    {
+      "id": 27211,
+      "name": "River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "north": 27209,
+        "south": 27212
+      },
+      "position": {
+        "x": 3,
+        "y": -19,
+        "z": 0
+      }
+    },
+    {
+      "id": 27212,
+      "name": "River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "north": 27211,
+        "south": 27213
+      },
+      "position": {
+        "x": 3,
+        "y": -20,
+        "z": 0
+      }
+    },
+    {
+      "id": 27213,
+      "name": "River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27214,
+        "north": 27212
+      },
+      "position": {
+        "x": 3,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27214,
+      "name": "River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27215,
+        "west": 27213
+      },
+      "position": {
+        "x": 4,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27215,
+      "name": "River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27216,
+        "west": 27214
+      },
+      "position": {
+        "x": 5,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27216,
+      "name": "River Canyon",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27217,
+        "west": 27215
+      },
+      "position": {
+        "x": 6,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27217,
+      "name": "Forgotten Sea",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27218,
+        "north": 27220,
+        "west": 27216
+      },
+      "position": {
+        "x": 7,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27218,
+      "name": "Forgotten Sea",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27219,
+        "north": 27221,
+        "west": 27217
+      },
+      "position": {
+        "x": 8,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27219,
+      "name": "Forgotten Sea",
+      "area": "Forgotten Canyon",
+      "environment": "shallowwater",
+      "exits": {
+        "east": 27228,
+        "north": 27222,
+        "west": 27218
+      },
+      "position": {
+        "x": 9,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27228,
+      "name": "Shoreline of the Forgotten Sea",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "north": 27227,
+        "south": 27229,
+        "west": 27219
+      },
+      "position": {
+        "x": 10,
+        "y": -21,
+        "z": 0
+      }
+    },
+    {
+      "id": 27229,
+      "name": "Edge of the Jungle",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27245,
+        "north": 27228,
+        "south": 27230
+      },
+      "position": {
+        "x": 10,
+        "y": -22,
+        "z": 0
+      }
+    },
+    {
+      "id": 27230,
+      "name": "Jungle Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27256,
+        "north": 27229,
+        "south": 27231
+      },
+      "position": {
+        "x": 10,
+        "y": -23,
+        "z": 0
+      }
+    },
+    {
+      "id": 27231,
+      "name": "Jungle Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27260,
+        "north": 27230,
+        "south": 27232
+      },
+      "position": {
+        "x": 10,
+        "y": -24,
+        "z": 0
+      }
+    },
+    {
+      "id": 27232,
+      "name": "Jungle Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27264,
+        "north": 27231,
+        "south": 27233
+      },
+      "position": {
+        "x": 10,
+        "y": -25,
+        "z": 0
+      }
+    },
+    {
+      "id": 27233,
+      "name": "Gate to Village",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27268,
+        "north": 27232,
+        "south": 27234
+      },
+      "position": {
+        "x": 10,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 27234,
+      "name": "Village Square",
+      "area": "Forgotten Canyon",
+      "environment": "field",
+      "exits": {
+        "east": 27239,
+        "north": 27233,
+        "south": 27243,
+        "west": 27235
+      },
+      "position": {
+        "x": 10,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 27239,
+      "name": "Dirt Path",
+      "area": "Forgotten Canyon",
+      "environment": "field",
+      "exits": {
+        "east": 27240,
+        "south": 27281,
+        "west": 27234
+      },
+      "position": {
+        "x": 11,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 27245,
+      "name": "Game Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27246,
+        "south": 27256,
+        "west": 27229
+      },
+      "position": {
+        "x": 11,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 27246,
+      "name": "Game Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27247,
+        "south": 27257,
+        "west": 27245
+      },
+      "position": {
+        "x": 12,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 27247,
+      "name": "Game Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27248,
+        "north": 27250,
+        "south": 27258,
+        "west": 27246
+      },
+      "position": {
+        "x": 13,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 27250,
+      "name": "Game Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "north": 27251,
+        "south": 27247
+      },
+      "position": {
+        "x": 13,
+        "y": -25,
+        "z": 0
+      }
+    },
+    {
+      "id": 27251,
+      "name": "Game Trail",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27252,
+        "north": 27253,
+        "south": 27250
+      },
+      "position": {
+        "x": 13,
+        "y": -24,
+        "z": 0
+      }
+    },
+    {
+      "id": 27256,
+      "name": "Deep in the Jungle",
+      "area": "Forgotten Canyon",
+      "environment": "indoors",
+      "exits": {
+        "east": 27257,
+        "north": 27245,
+        "south": 27260,
+        "west": 27230
+      },
+      "position": {
+        "x": 11,
+        "y": -27,
+        "z": 0
+      }
+    },
+    {
+      "id": 27268,
+      "name": "Deep in the Jungle",
+      "area": "Forgotten Canyon",
+      "environment": "node",
+      "exits": {
+        "east": 27269,
+        "north": 27264,
+        "south": 27256,
+        "west": 27233
+      },
+      "position": {
+        "x": 11,
+        "y": -26,
+        "z": 0
+      }
+    },
+    {
+      "id": 27281,
+      "name": "Crop Field",
+      "area": "Forgotten Canyon",
+      "environment": "field",
+      "exits": {
+        "north": 27239,
+        "south": 27282
+      },
+      "position": {
+        "x": 11,
+        "y": -28,
         "z": 0
       }
     },
@@ -2375,6 +5605,55 @@
       "position": {
         "x": -2,
         "y": 7,
+        "z": 0
+      }
+    },
+    {
+      "id": 29481,
+      "name": "A Cobblestone Pathway",
+      "area": "Forests of Europe",
+      "environment": "indoors",
+      "exits": {
+        "east": 10908,
+        "north": 29482,
+        "south": 29490,
+        "west": 1450
+      },
+      "position": {
+        "x": 48,
+        "y": -64,
+        "z": 0
+      }
+    },
+    {
+      "id": 29490,
+      "name": "A Cobblestone Pathway",
+      "area": "Forests of Europe",
+      "environment": "indoors",
+      "exits": {
+        "north": 29481,
+        "south": 29493
+      },
+      "position": {
+        "x": 48,
+        "y": -65,
+        "z": 0
+      }
+    },
+    {
+      "id": 29493,
+      "name": "A Cobblestone Pathway",
+      "area": "Forests of Europe",
+      "environment": "indoors",
+      "exits": {
+        "east": 3611,
+        "north": 29490,
+        "south": 29496,
+        "west": 3610
+      },
+      "position": {
+        "x": 48,
+        "y": -66,
         "z": 0
       }
     },
@@ -2841,6 +6120,243 @@
         "south"
       ],
       "note": "Levels 20-40"
+    },
+    {
+      "name": "Monastery",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "west",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "east"
+      ],
+      "note": "Levels 35-50"
+    },
+    {
+      "name": "Damascus",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "west",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "west",
+        "open south",
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "north",
+        "east",
+        "north",
+        "north",
+        "north",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north",
+        "north"
+      ],
+      "note": "Levels 55-70"
+    },
+    {
+      "name": "Gangrel Zoo",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "west",
+        "north",
+        "north",
+        "enter rift"
+      ],
+      "note": "Levels 55-85"
+    },
+    {
+      "name": "Setite Temple",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "east",
+        "south",
+        "south"
+      ],
+      "note": "Levels 70-120"
+    },
+    {
+      "name": "Docks",
+      "from": null,
+      "to": null,
+      "commands": [
+        "recall",
+        "south",
+        "south",
+        "west",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "west",
+        "west",
+        "south",
+        "west",
+        "west",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "east",
+        "east",
+        "south",
+        "east",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "south",
+        "list"
+      ]
     }
-  ]
+  ],
+  "location_times": {
+    "damascus": 1796199327,
+    "docks": 1796199474,
+    "gangrel zoo": 1796199327,
+    "monastery": 1796199327,
+    "setite temple": 1796199327
+  }
 }
