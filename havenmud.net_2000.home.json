@@ -2799,22 +2799,6 @@
       }
     },
     {
-      "id": 2526,
-      "name": "Junction of the Recreation Room and the Office Hallway",
-      "area": "Saint John's Hospital",
-      "environment": "indoors",
-      "exits": {
-        "east": 2599,
-        "north": 30000,
-        "west": 2504
-      },
-      "position": {
-        "x": 75,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
       "id": 2547,
       "name": "Cobblestone Path on the Hospital Grounds",
       "area": "Saint John's Hospital",
@@ -9241,68 +9225,11 @@
       "area": "Saint John's Ext.",
       "environment": "indoors",
       "exits": {
-        "north": 30001,
-        "south": 2526
+        "north": 30001
       },
       "position": {
         "x": 75,
         "y": 0,
-        "z": 0
-      },
-      "doors": {
-        "south": [
-          "open soth",
-          "open south"
-        ]
-      }
-    },
-    {
-      "id": 30001,
-      "name": "Offices of the Hospital",
-      "area": "Saint John's Ext.",
-      "environment": "indoors",
-      "exits": {
-        "north": 30004,
-        "south": 30000,
-        "west": 30002
-      },
-      "position": {
-        "x": 75,
-        "y": 1,
-        "z": 0
-      },
-      "doors": {
-        "west": [
-          "open door",
-          "open west"
-        ]
-      }
-    },
-    {
-      "id": 30002,
-      "name": "Matron's Office",
-      "area": "Saint John's Ext.",
-      "environment": "indoors",
-      "exits": {
-        "east": 30001
-      },
-      "position": {
-        "x": 74,
-        "y": 1,
-        "z": 0
-      }
-    },
-    {
-      "id": 30004,
-      "name": "Offices of the Hospital",
-      "area": "Saint John's Ext.",
-      "environment": "indoors",
-      "exits": {
-        "south": 30001
-      },
-      "position": {
-        "x": 75,
-        "y": 2,
         "z": 0
       }
     },
