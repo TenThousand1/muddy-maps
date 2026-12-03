@@ -2,6 +2,20 @@
   "version": 1,
   "rooms": [
     {
+      "id": 2,
+      "name": "Limbo",
+      "area": "Limbo",
+      "environment": "city",
+      "exits": {
+        "up": 701
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -1
+      }
+    },
+    {
       "id": 31,
       "name": "{GFallen Heroes{x",
       "area": "Limbo",
